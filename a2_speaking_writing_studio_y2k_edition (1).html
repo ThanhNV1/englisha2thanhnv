@@ -1,0 +1,2156 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A2 SPEAKING & WRITING STUDIO // Y2K EDITION</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,500;0,600;0,700;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['"Chakra Petch"', 'sans-serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        mono: ['"Space Mono"', 'monospace'],
+                    },
+                    colors: {
+                        y2k: {
+                            pink: '#FF2A85',
+                            hotpink: '#FF66B2',
+                            cyan: '#00F0FF',
+                            lime: '#CCFF00',
+                            purple: '#9D4EDD',
+                            dark: '#140F2D',
+                            surface: '#F4F6FF',
+                            chrome: '#E2E8F0'
+                        }
+                    },
+                    boxShadow: {
+                        'y2k': '4px 4px 0px #140F2D',
+                        'y2k-lg': '7px 7px 0px #140F2D',
+                        'y2k-pink': '5px 5px 0px #FF2A85',
+                        'y2k-cyan': '5px 5px 0px #00F0FF',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #EBF1FF;
+            background-image: 
+                radial-gradient(#9D4EDD 1px, transparent 1px),
+                radial-gradient(#FF2A85 1px, #EBF1FF 1px);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+            color: #140F2D;
+            overflow-x: hidden;
+        }
+        .y2k-window {
+            background: #FFFFFF;
+            border: 3px solid #140F2D;
+            border-radius: 18px;
+            box-shadow: 6px 6px 0px #140F2D;
+        }
+        .y2k-titlebar {
+            background: linear-gradient(90deg, #FF2A85 0%, #9D4EDD 50%, #00F0FF 100%);
+            border-bottom: 3px solid #140F2D;
+            border-top-left-radius: 14px;
+            border-top-right-radius: 14px;
+        }
+        .y2k-btn {
+            border: 2.5px solid #140F2D;
+            box-shadow: 3px 3px 0px #140F2D;
+            transition: all 0.12s ease;
+        }
+        .y2k-btn:hover {
+            transform: translate(-1px, -1px);
+            box-shadow: 5px 5px 0px #140F2D;
+        }
+        .y2k-btn:active {
+            transform: translate(2px, 2px);
+            box-shadow: 1px 1px 0px #140F2D;
+        }
+        .y2k-pill-active {
+            background: #CCFF00 !important;
+            color: #140F2D !important;
+            font-weight: 800;
+            transform: translate(-1px, -1px);
+            box-shadow: 4px 4px 0px #140F2D;
+        }
+        .chrome-badge {
+            background: linear-gradient(135deg, #ffffff 0%, #dbeafe 45%, #f3e8ff 55%, #ffffff 100%);
+            border: 2px solid #140F2D;
+        }
+        /* Custom Scrollbar Y2K */
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: #EBF1FF; border-left: 2px solid #140F2D; }
+        ::-webkit-scrollbar-thumb { background: #FF2A85; border: 2px solid #140F2D; border-radius: 99px; }
+    </style>
+</head>
+<body class="min-h-screen font-sans pb-12">
+
+    <!-- Top Marquee Y2K Ticker -->
+    <div class="bg-[#140F2D] text-[#CCFF00] font-mono text-xs py-1.5 px-3 border-b-2 border-[#140F2D] overflow-hidden whitespace-nowrap flex items-center justify-between">
+        <div class="flex items-center gap-2">
+            <span class="inline-block w-2.5 h-2.5 rounded-full bg-[#FF2A85] animate-ping"></span>
+            <span class="font-bold tracking-wider">SYS.ONLINE // NGUYỄN VĂN THÀNH (HUC)</span>
+        </div>
+        <div class="hidden sm:block text-[#00F0FF]">
+            ★ A2 SPEAKING & WRITING MASTER OS v2.0 ★ TARGET: PASS 7.0+ ★
+        </div>
+        <div class="font-bold text-white">12 UNITS LOADED</div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 pt-5">
+
+        <!-- Hero Window Header -->
+        <header class="y2k-window mb-6">
+            <div class="y2k-titlebar px-4 py-2 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <span class="w-3.5 h-3.5 rounded-full bg-[#CCFF00] border-2 border-[#140F2D]"></span>
+                    <span class="w-3.5 h-3.5 rounded-full bg-[#00F0FF] border-2 border-[#140F2D]"></span>
+                    <span class="w-3.5 h-3.5 rounded-full bg-white border-2 border-[#140F2D]"></span>
+                    <span class="font-mono text-xs sm:text-sm font-bold text-white drop-shadow-[1px_1px_0_#140F2D] ml-1">
+                        C:\USERS\THANH_HUC\A2_SPEAKING_STUDIO.EXE
+                    </span>
+                </div>
+                <span class="chrome-badge px-2.5 py-0.5 rounded-full font-mono text-[11px] font-bold">
+                    Y2K EDITION ✦ 2026
+                </span>
+            </div>
+            <div class="p-4 sm:p-6 bg-gradient-to-br from-white via-[#F8FAFF] to-[#FCE7F3] rounded-b-[15px]">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                    <div>
+                        <div class="inline-flex items-center gap-1.5 bg-[#CCFF00] border-2 border-[#140F2D] px-3 py-1 rounded-full text-xs font-extrabold mb-2 shadow-[2px_2px_0_#140F2D]">
+                            <span>⚡</span> LỘ TRÌNH TỪ VIẾT CHUẨN NGỮ PHÁP ĐẾN NÓI TRÔI CHẢY A2
+                        </div>
+                        <h1 class="font-display text-2xl sm:text-4xl font-bold tracking-tight text-[#140F2D] uppercase">
+                            A2 Speaking <span class="text-[#FF2A85]">&</span> Grammar Lab
+                        </h1>
+                        <p class="text-sm sm:text-base text-slate-700 mt-1 max-w-2xl">
+                            Tách trọn <strong>Part 1 (Cá nhân hóa cho Thành)</strong> + <strong>12 Unit Cue Card & Part 3</strong>. 
+                            Học cách triển khai ý 4 bước, công thức ngữ pháp chống sai và <strong>Trình chấm lỗi viết chi tiết từng câu</strong>!
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2.5">
+                        <button onclick="switchMainMode('part1')" id="btn-mode-part1" class="y2k-btn bg-[#00F0FF] px-4 py-2.5 rounded-xl font-display font-bold text-sm flex items-center gap-2">
+                            <span>🪪</span> PART 1: GIỚI THIỆU BẢN THÂN
+                        </button>
+                        <button onclick="switchMainMode('units')" id="btn-mode-units" class="y2k-btn y2k-pill-active bg-white px-4 py-2.5 rounded-xl font-display font-bold text-sm flex items-center gap-2">
+                            <span>💿</span> 12 UNIT SPEAKING & WRITING
+                        </button>
+                        <button onclick="switchMainMode('grammar-cheat')" id="btn-mode-grammar" class="y2k-btn bg-[#FF66B2] text-white px-4 py-2.5 rounded-xl font-display font-bold text-sm flex items-center gap-2">
+                            <span>🛠️</span> BÍ KÍP CHỐNG SAI NGỮ PHÁP
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ==================== MODE 1: PART 1 SELF-INTRODUCTION ==================== -->
+        <section id="section-part1" class="hidden space-y-6">
+            <div class="y2k-window">
+                <div class="y2k-titlebar px-4 py-2.5 flex items-center justify-between">
+                    <span class="font-display font-bold text-white text-sm sm:text-base drop-shadow-[1px_1px_0_#140F2D]">
+                        🪪 SPEAKING PART 1: SELF-INTRODUCTION (HỒ SƠ CÁ NHÂN: NGUYỄN VĂN THÀNH)
+                    </span>
+                    <span class="bg-[#CCFF00] border-2 border-[#140F2D] px-2.5 py-0.5 rounded-full text-xs font-bold">
+                        9 CÂU ĂN ĐIỂM CHẮC
+                    </span>
+                </div>
+                <div class="p-4 sm:p-6">
+                    <div class="bg-[#F0FDFA] border-2 border-[#140F2D] rounded-2xl p-4 mb-6 shadow-[4px_4px_0_#00F0FF]">
+                        <h3 class="font-display font-bold text-base sm:text-lg text-[#140F2D] flex items-center gap-2">
+                            <span>💡</span> Chiến thuật viết & nói Part 1 không bao giờ bị trừ điểm:
+                        </h3>
+                        <ul class="text-sm text-slate-700 mt-2 space-y-1.5 list-disc pl-5">
+                            <li><strong>Không trả lời cộc lốc 1 từ:</strong> Thay vì chỉ nói <em>"Nam Định"</em>, hãy nói trọn câu có chủ ngữ + động từ: <em>"I was born in Nam Định."</em></li>
+                            <li><strong>Chú ý giới từ "tử huyệt":</strong> Nơi sinh dùng <code>in</code> (in Nam Định), ngày sinh cụ thể dùng <code>on</code> (on July 8th), phương tiện đi bộ dùng <code>walk to school</code> hoặc <code>on foot</code> (tuyệt đối không nói <em>by foot</em>).</li>
+                            <li><strong>Đánh vần & Đọc số:</strong> Số 0 trong SĐT đọc là <code>zero</code> hoặc <code>oh</code>; dấu chấm trong email đọc là <code>dot</code>.</li>
+                        </ul>
+                    </div>
+
+                    <div id="part1-cards" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Rendered by JS -->
+                    </div>
+
+                    <!-- Mini Practice Box for Part 1 -->
+                    <div class="mt-6 bg-[#FFF5F9] border-2 border-[#140F2D] rounded-2xl p-4 sm:p-5">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <h4 class="font-display font-bold text-base sm:text-lg text-[#FF2A85]">
+                                ✍️ Ghép thành đoạn văn giới thiệu hoàn chỉnh (Luyện viết & kiểm tra lỗi)
+                            </h4>
+                            <button onclick="fillPart1Sample()" class="y2k-btn bg-[#CCFF00] text-xs font-bold px-3 py-1.5 rounded-lg">
+                                Nạp đoạn mẫu chuẩn của Thành
+                            </button>
+                        </div>
+                        <textarea id="part1-textarea" rows="4" class="w-full p-3.5 rounded-xl border-2 border-[#140F2D] font-sans text-sm focus:outline-none focus:ring-2 focus:ring-[#FF2A85]" placeholder="Thử tự viết lại đoạn giới thiệu bản thân bằng tiếng Anh của bạn vào đây (tên, ngày sinh, nơi ở KTX ĐH Văn hóa Hà Nội, cách đi học...) rồi bấm Chấm Lỗi nhé!"></textarea>
+                        <div class="mt-3 flex flex-wrap items-center gap-3">
+                            <button onclick="gradeCustomText('part1-textarea', 'part1-feedback', 'part1')" class="y2k-btn bg-[#FF2A85] text-white font-display font-bold text-sm px-5 py-2.5 rounded-xl">
+                                🔍 CHẤM ĐIỂM & SỬA LỖI NGỮ PHÁP
+                            </button>
+                            <button onclick="saveEssayEntry('part1')" class="y2k-btn bg-[#CCFF00] text-[#140F2D] font-display font-bold text-sm px-4 py-2.5 rounded-xl">
+                                💾 LƯU BÀI PART 1 VÀO SỔ
+                            </button>
+                            <button onclick="speakText(document.getElementById('part1-textarea').value)" class="y2k-btn bg-[#00F0FF] text-[#140F2D] font-display font-bold text-sm px-4 py-2.5 rounded-xl">
+                                🔊 NGHE ĐỌC MẪU
+                            </button>
+                        </div>
+                        <div id="part1-feedback" class="mt-4 hidden"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== MODE 2: 12 UNITS STUDIO ==================== -->
+        <section id="section-units" class="space-y-6">
+            
+            <!-- 12 Unit Selector Bar -->
+            <div class="y2k-window p-3 sm:p-4 bg-white">
+                <div class="flex items-center justify-between mb-2.5">
+                    <span class="font-display font-bold text-xs sm:text-sm uppercase tracking-wider text-[#9D4EDD]">
+                        💿 CHỌN UNIT ĐỂ HỌC CÁCH TRIỂN KHAI Ý & LUYỆN VIẾT (1 - 12):
+                    </span>
+                    <span id="unit-progress-badge" class="font-mono text-xs bg-[#140F2D] text-[#CCFF00] px-2.5 py-0.5 rounded-full">
+                        Đang chọn: UNIT 1
+                    </span>
+                </div>
+                <div id="unit-selector-grid" class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-12 gap-2">
+                    <!-- 12 Unit buttons generated by JS -->
+                </div>
+            </div>
+
+            <!-- Active Unit Main Workspace -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                
+                <!-- LEFT COLUMN: Hướng dẫn triển khai ý, Ngữ pháp, Từ vựng, Bài mẫu -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="y2k-window">
+                        <div class="y2k-titlebar px-4 py-2.5 flex items-center justify-between">
+                            <span id="unit-header-title" class="font-display font-bold text-white text-sm sm:text-base drop-shadow-[1px_1px_0_#140F2D]">
+                                UNIT 1: MIRRORING REAL TRAITS
+                            </span>
+                            <span class="bg-white border-2 border-[#140F2D] px-2.5 py-0.5 rounded-full font-mono text-xs font-bold">
+                                A2 LEVEL
+                            </span>
+                        </div>
+
+                        <!-- Sub-tabs inside Unit -->
+                        <div class="flex border-b-2 border-[#140F2D] bg-[#F8FAFF] overflow-x-auto">
+                            <button onclick="switchUnitTab('blueprint')" id="utab-blueprint" class="px-4 py-3 font-display font-bold text-xs sm:text-sm border-r-2 border-[#140F2D] bg-[#CCFF00] whitespace-nowrap">
+                                1. CÁCH TRIỂN KHAI Ý & NGỮ PHÁP
+                            </button>
+                            <button onclick="switchUnitTab('samples')" id="utab-samples" class="px-4 py-3 font-display font-bold text-xs sm:text-sm border-r-2 border-[#140F2D] bg-white hover:bg-pink-50 whitespace-nowrap">
+                                2. BÀI MẪU PART 2 & PART 3
+                            </button>
+                            <button onclick="switchUnitTab('vocab')" id="utab-vocab" class="px-4 py-3 font-display font-bold text-xs sm:text-sm bg-white hover:bg-cyan-50 whitespace-nowrap">
+                                3. TỪ VỰNG & CỤM ĂN ĐIỂM
+                            </button>
+                        </div>
+
+                        <!-- Tab Content Area -->
+                        <div class="p-4 sm:p-6">
+                            <!-- TAB 1: BLUEPRINT & GRAMMAR -->
+                            <div id="ucontent-blueprint" class="space-y-5">
+                                <!-- Cue Card Box -->
+                                <div class="bg-[#FFFBEB] border-2 border-[#140F2D] rounded-2xl p-4 shadow-[4px_4px_0_#140F2D]">
+                                    <div class="flex items-center justify-between mb-1.5">
+                                        <span class="bg-[#140F2D] text-[#CCFF00] font-mono text-[11px] font-bold px-2.5 py-0.5 rounded">
+                                            A2 SPEAKING PART 2 - CUE CARD
+                                        </span>
+                                        <span class="text-xs font-bold text-slate-500">Nói 1 - 2 phút</span>
+                                    </div>
+                                    <h3 id="cue-card-topic" class="font-bold text-base sm:text-lg text-[#140F2D] mt-1"></h3>
+                                    <p class="text-xs font-bold uppercase text-slate-500 mt-2 mb-1">You should say (4 ý bắt buộc phải có):</p>
+                                    <ul id="cue-card-bullets" class="space-y-1 text-sm text-slate-800 list-disc pl-5 font-medium"></ul>
+                                </div>
+
+                                <!-- Core Grammar Focus -->
+                                <div class="bg-[#F3E8FF] border-2 border-[#140F2D] rounded-2xl p-4">
+                                    <h4 class="font-display font-bold text-base text-[#6B21A8] flex items-center gap-2 mb-2">
+                                        <span>⚡</span> NGỮ PHÁP TRỌNG TÂM (KHÔNG ĐƯỢC SAI Ở UNIT NÀY)
+                                    </h4>
+                                    <div id="unit-grammar-box" class="text-sm text-slate-800 space-y-2"></div>
+                                </div>
+
+                                <!-- Step-by-Step Writing Formula (4 Bước triển khai ý) -->
+                                <div>
+                                    <h4 class="font-display font-bold text-base text-[#140F2D] flex items-center gap-2 mb-3">
+                                        <span>🧩</span> CÔNG THỨC VIẾT BÀI 4 BƯỚC (TỪ Ý TIẾNG VIỆT → CÂU TIẾNG ANH)
+                                    </h4>
+                                    <div id="unit-steps-box" class="space-y-3"></div>
+                                </div>
+                            </div>
+
+                            <!-- TAB 2: MODEL ANSWERS -->
+                            <div id="ucontent-samples" class="hidden space-y-5">
+                                <div class="bg-[#F0FDF4] border-2 border-[#140F2D] rounded-2xl p-4">
+                                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                                        <span class="bg-[#140F2D] text-[#00F0FF] font-mono text-xs font-bold px-2.5 py-1 rounded">
+                                            BÀI MẪU PART 2 HOÀN CHỈNH (TRÌNH ĐỘ A2+)
+                                        </span>
+                                        <div class="flex gap-2">
+                                            <button onclick="speakCurrentSample()" class="y2k-btn bg-[#00F0FF] text-xs font-bold px-3 py-1.5 rounded-lg">
+                                                🔊 Nghe phát âm
+                                            </button>
+                                            <button onclick="copySampleToEditor()" class="y2k-btn bg-[#CCFF00] text-xs font-bold px-3 py-1.5 rounded-lg">
+                                                📋 Đưa sang khung viết để tập sửa
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div id="unit-sample-p2" class="text-sm sm:text-base leading-relaxed text-slate-900 bg-white p-4 rounded-xl border-2 border-[#140F2D] mt-2"></div>
+                                    <div id="unit-sample-p2-vi" class="text-xs sm:text-sm text-slate-600 mt-3 italic bg-white/70 p-3 rounded-xl border border-dashed border-slate-400"></div>
+                                </div>
+
+                                <!-- Part 3 Follow-up Questions -->
+                                <div class="bg-[#FFF1F2] border-2 border-[#140F2D] rounded-2xl p-4">
+                                    <h4 class="font-display font-bold text-base text-[#E11D48] mb-3 flex items-center gap-2">
+                                        <span>💬</span> PART 3: CÂU HỎI THẢO LUẬN CHUYÊN SÂU & CÁCH TRẢ LỜI
+                                    </h4>
+                                    <div id="unit-part3-box" class="space-y-4"></div>
+                                </div>
+                            </div>
+
+                            <!-- TAB 3: VOCABULARY -->
+                            <div id="ucontent-vocab" class="hidden space-y-4">
+                                <div class="bg-[#ECFEFF] border-2 border-[#140F2D] rounded-xl p-3 text-xs sm:text-sm">
+                                    <strong>Mẹo nhớ từ vựng A2:</strong> Đừng học từ đơn lẻ! Hãy học cả <strong>cụm từ (collocation)</strong> và thử đặt 1 câu có chứa từ đó ngay ở khung luyện viết bên phải.
+                                </div>
+                                <div id="unit-vocab-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN: PHÒNG LUYỆN VIẾT & CHẤM LỖI NGỮ PHÁP CHI TIẾT -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="y2k-window sticky top-4">
+                        <div class="y2k-titlebar px-4 py-2.5 flex items-center justify-between">
+                            <span class="font-display font-bold text-white text-sm sm:text-base drop-shadow-[1px_1px_0_#140F2D]">
+                                ✍️ PHÒNG LUYỆN VIẾT & CHẤM GẮT CHUẨN A2
+                            </span>
+                            <span class="bg-[#FF2A85] text-white border-2 border-[#140F2D] px-2 py-0.5 rounded text-[11px] font-mono font-bold">
+                                STRICT RUBRIC
+                            </span>
+                        </div>
+                        <div class="p-4 sm:p-5 bg-white rounded-b-[15px]">
+                            <div class="flex items-center justify-between mb-2">
+                                <label class="text-xs font-extrabold uppercase text-slate-700">
+                                    Chọn phần bạn muốn tập viết:
+                                </label>
+                                <select id="writing-target-select" onchange="updateWritingPromptHint()" class="border-2 border-[#140F2D] rounded-lg px-2.5 py-1 text-xs font-bold bg-[#F4F6FF] focus:outline-none">
+                                    <option value="part2">Part 2: Bài nói Cue Card (80-130 từ)</option>
+                                    <option value="part3_q1">Part 3: Trả lời Question 1 (30-50 từ)</option>
+                                    <option value="part3_q2">Part 3: Trả lời Question 2 (30-50 từ)</option>
+                                </select>
+                            </div>
+
+                            <!-- Dynamic Hint for Current Selection -->
+                            <div id="writing-prompt-hint" class="bg-[#F8FAFF] border-2 border-dashed border-[#9D4EDD] rounded-xl p-3 text-xs text-slate-700 mb-3">
+                                <!-- Filled by JS -->
+                            </div>
+
+                            <!-- Starter Frame Toggle -->
+                            <div class="flex flex-wrap gap-2 mb-2.5">
+                                <button onclick="insertStarterTemplate()" class="text-xs font-bold bg-[#E0E7FF] hover:bg-[#C7D2FE] border border-[#140F2D] px-2.5 py-1 rounded-lg transition">
+                                    ✨ Chèn khung sườn câu (Điền vào chỗ trống)
+                                </button>
+                                <button onclick="clearEditor()" class="text-xs font-bold bg-slate-100 hover:bg-slate-200 border border-[#140F2D] px-2.5 py-1 rounded-lg transition">
+                                    🗑️ Xóa trắng
+                                </button>
+                            </div>
+
+                            <!-- Writing Area -->
+                            <div class="relative">
+                                <textarea id="unit-writing-input" oninput="updateWordCount()" rows="8" class="w-full p-3.5 rounded-xl border-2 border-[#140F2D] font-sans text-sm leading-relaxed focus:outline-none focus:ring-2 focus:ring-[#FF2A85] bg-[#FFFDF9]" placeholder="Viết bài của bạn bằng tiếng Anh tại đây... Đừng sợ sai ngữ pháp! Cứ viết ra, hệ thống sẽ soi từng lỗi chia thì, mạo từ, giới từ và giải thích cặn kẽ cho bạn."></textarea>
+                                <div class="flex justify-between items-center mt-1.5 text-xs font-mono text-slate-500">
+                                    <span id="word-counter">Số từ: 0 từ</span>
+                                    <span>Mục tiêu Part 2: ~80 - 120 từ</span>
+                                </div>
+                            </div>
+
+                            <!-- Action Buttons -->
+                            <div class="grid grid-cols-2 gap-2.5 mt-3">
+                                <button onclick="evaluateUnitWriting()" class="col-span-2 y2k-btn bg-[#FF2A85] text-white font-display font-bold text-sm sm:text-base py-3 rounded-xl flex items-center justify-center gap-2">
+                                    <span>🔍</span> CHẤM ĐIỂM & SỬA LỖI NGỮ PHÁP CHI TIẾT
+                                </button>
+                                <button onclick="saveEssayEntry('unit')" class="col-span-2 y2k-btn bg-[#CCFF00] text-[#140F2D] font-display font-bold text-xs sm:text-sm py-2.5 rounded-xl flex items-center justify-center gap-2">
+                                    <span>💾</span> LƯU BÀI VIẾT NÀY VÀO SỔ TAY ĐỂ ĐỌC LẠI
+                                </button>
+                                <button onclick="speakText(document.getElementById('unit-writing-input').value)" class="y2k-btn bg-[#00F0FF] text-[#140F2D] font-display font-bold text-xs py-2 rounded-xl">
+                                    🔊 NGHE BÀI CỦA TÔI
+                                </button>
+                                <button onclick="copyFeedbackReport()" class="y2k-btn bg-white text-[#140F2D] font-display font-bold text-xs py-2 rounded-xl">
+                                    📋 COPY KẾT QUẢ CHẤM
+                                </button>
+                            </div>
+
+                            <!-- Detailed Evaluation Output -->
+                            <div id="unit-writing-feedback" class="mt-4 hidden space-y-3">
+                                <!-- Filled dynamically by Grammar & Rubric Engine -->
+                            </div>
+
+                            <!-- Saved Essays Notebook Drawer/Section -->
+                            <div class="mt-5 pt-4 border-t-2 border-dashed border-[#140F2D]">
+                                <div class="flex items-center justify-between mb-2.5">
+                                    <span class="font-display font-bold text-xs sm:text-sm text-[#140F2D] flex items-center gap-1.5">
+                                        <span>📒</span> SỔ TAY BÀI ĐÃ LƯU (<span id="saved-count-badge">0</span> BÀI)
+                                    </span>
+                                    <select id="saved-filter-select" onchange="renderSavedEssays()" class="border border-[#140F2D] rounded-lg px-2 py-0.5 text-[11px] font-bold bg-[#F4F6FF]">
+                                        <option value="all">Tất cả bài đã lưu</option>
+                                        <option value="current">Chỉ Unit đang học</option>
+                                    </select>
+                                </div>
+                                <div id="saved-essays-list" class="space-y-2.5 max-h-80 overflow-y-auto pr-1">
+                                    <!-- Rendered by JS -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== MODE 3: GRAMMAR ANTI-MISTAKE GUIDE ==================== -->
+        <section id="section-grammar-cheat" class="hidden space-y-6">
+            <div class="y2k-window">
+                <div class="y2k-titlebar px-4 py-2.5 flex items-center justify-between">
+                    <span class="font-display font-bold text-white text-sm sm:text-base drop-shadow-[1px_1px_0_#140F2D]">
+                        🛠️ CẨM NANG CHỐNG SAI NGỮ PHÁP KHI VIẾT & NÓI A2 (DÀNH RIÊNG CHO THÀNH)
+                    </span>
+                    <span class="bg-[#CCFF00] border-2 border-[#140F2D] px-2.5 py-0.5 rounded-full text-xs font-bold">
+                        7 LỖI HAY GẶP NHẤT
+                    </span>
+                </div>
+                <div class="p-4 sm:p-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="border-2 border-[#140F2D] rounded-2xl p-4 bg-[#FFF1F2]">
+                        <span class="bg-[#FF2A85] text-white text-xs font-bold px-2.5 py-0.5 rounded-full">LỖI #1: QUÊN CHIA ĐỘNG TỪ NGÔI HE/SHE/IT</span>
+                        <h4 class="font-bold text-base mt-2">Thì Hiện tại đơn (Unit 1, 4, 8)</h4>
+                        <p class="text-sm text-slate-700 mt-1">Khi chủ ngữ là <strong>He / She / It / My friend / My mother</strong>, động từ thường bắt buộc phải thêm <strong>-s / -es</strong>, hoặc dùng <strong>has / is / does</strong>.</p>
+                        <div class="mt-2 bg-white p-2.5 rounded-xl border border-[#140F2D] text-xs space-y-1">
+                            <p class="text-red-600">❌ Sai: She <u>wear</u> jeans and <u>have</u> long hair.</p>
+                            <p class="text-emerald-700 font-bold">✅ Đúng: She <u>wears</u> jeans and <u>has</u> long hair.</p>
+                        </div>
+                    </div>
+
+                    <div class="border-2 border-[#140F2D] rounded-2xl p-4 bg-[#F0FDFA]">
+                        <span class="bg-[#00F0FF] text-[#140F2D] text-xs font-bold px-2.5 py-0.5 rounded-full">LỖI #2: KỂ CHUYỆN QUÁ KHỨ NHƯNG QUÊN ĐỔI THÌ</span>
+                        <h4 class="font-bold text-base mt-2">Thì Quá khứ đơn (Unit 2, 7, 9, 11, 12)</h4>
+                        <p class="text-sm text-slate-700 mt-1">Đề bài hỏi <em>"in the past / last year / primary school"</em> thì toàn bộ động từ kể chuyện phải chuyển sang <strong>V-ed hoặc cột 2 (went, saw, was/were, had, bought)</strong>.</p>
+                        <div class="mt-2 bg-white p-2.5 rounded-xl border border-[#140F2D] text-xs space-y-1">
+                            <p class="text-red-600">❌ Sai: Last summer, I <u>go</u> to Da Nang and <u>stay</u> in a hotel.</p>
+                            <p class="text-emerald-700 font-bold">✅ Đúng: Last summer, I <u>went</u> to Da Nang and <u>stayed</u> in a hotel.</p>
+                        </div>
+                    </div>
+
+                    <div class="border-2 border-[#140F2D] rounded-2xl p-4 bg-[#FAF5FF]">
+                        <span class="bg-[#9D4EDD] text-white text-xs font-bold px-2.5 py-0.5 rounded-full">LỖI #3: DÙNG SAI "TO BE" VỚI ĐỘNG TỪ THƯỜNG</span>
+                        <h4 class="font-bold text-base mt-2">Thừa "am / is / are / was / were"</h4>
+                        <p class="text-sm text-slate-700 mt-1">Không bao giờ viết <code>I am go</code> hay <code>She is like</code>. Nếu là hành động bình thường, bỏ <em>to be</em> đi; chỉ dùng <em>to be + V-ing</em> khi đang diễn ra.</p>
+                        <div class="mt-2 bg-white p-2.5 rounded-xl border border-[#140F2D] text-xs space-y-1">
+                            <p class="text-red-600">❌ Sai: I <u>am walk</u> to school every day.</p>
+                            <p class="text-emerald-700 font-bold">✅ Đúng: I <u>walk</u> to school every day.</p>
+                        </div>
+                    </div>
+
+                    <div class="border-2 border-[#140F2D] rounded-2xl p-4 bg-[#FEFCE8]">
+                        <span class="bg-[#CCFF00] text-[#140F2D] border border-[#140F2D] text-xs font-bold px-2.5 py-0.5 rounded-full">LỖI #4: THIẾU MẠO TỪ A / AN / THE</span>
+                        <h4 class="font-bold text-base mt-2">Danh từ đếm được số ít phải có mạo từ</h4>
+                        <p class="text-sm text-slate-700 mt-1">Trước danh từ số ít đếm được (<em>student, friend, hotel, smartphone</em>) phải có <strong>a / an / the / my / this</strong>.</p>
+                        <div class="mt-2 bg-white p-2.5 rounded-xl border border-[#140F2D] text-xs space-y-1">
+                            <p class="text-red-600">❌ Sai: He is <u>good student</u> and I live in <u>dormitory</u>.</p>
+                            <p class="text-emerald-700 font-bold">✅ Đúng: He is <u>a good student</u> and I live in <u>a dormitory</u>.</p>
+                        </div>
+                    </div>
+
+                    <div class="border-2 border-[#140F2D] rounded-2xl p-4 bg-[#EFF6FF]">
+                        <span class="bg-[#3B82F6] text-white text-xs font-bold px-2.5 py-0.5 rounded-full">LỖI #5: CÂU ĐIỀU KIỆN LOẠI 1 & LỜI KHUYÊN (UNIT 8)</span>
+                        <h4 class="font-bold text-base mt-2">Mệnh đề IF không dùng WILL</h4>
+                        <p class="text-sm text-slate-700 mt-1">Sau <code>If</code> chia <strong>Hiện tại đơn</strong>, vế còn lại mới dùng <code>will + V</code>. Sau <code>should / shouldn't / must / have to</code> luôn là <strong>V nguyên mẫu</strong>.</p>
+                        <div class="mt-2 bg-white p-2.5 rounded-xl border border-[#140F2D] text-xs space-y-1">
+                            <p class="text-red-600">❌ Sai: If you <u>will study</u> hard, you should <u>to pass</u>.</p>
+                            <p class="text-emerald-700 font-bold">✅ Đúng: If you <u>study</u> hard, you <u>will pass</u>. / You should <u>study</u>.</p>
+                        </div>
+                    </div>
+
+                    <div class="border-2 border-[#140F2D] rounded-2xl p-4 bg-[#ECFDF5]">
+                        <span class="bg-[#10B981] text-white text-xs font-bold px-2.5 py-0.5 rounded-full">LỖI #6: THỂ BỊ ĐỘNG PHÁT MINH (UNIT 10)</span>
+                        <h4 class="font-bold text-base mt-2">Phát minh phải dùng Bị động Quá khứ</h4>
+                        <p class="text-sm text-slate-700 mt-1">Đồ vật không tự phát minh ra nó, nên phải dùng <strong>was / were + V3/ed + by...</strong></p>
+                        <div class="mt-2 bg-white p-2.5 rounded-xl border border-[#140F2D] text-xs space-y-1">
+                            <p class="text-red-600">❌ Sai: The smartphone <u>invented</u> in 2007.</p>
+                            <p class="text-emerald-700 font-bold">✅ Đúng: The first iPhone <u>was invented</u> in 2007.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Custom Toast Notification (No alert()) -->
+    <div id="y2k-toast" class="fixed bottom-5 right-5 z-50 hidden bg-[#140F2D] text-[#CCFF00] border-2 border-[#CCFF00] px-4 py-3 rounded-xl shadow-[4px_4px_0_#FF2A85] font-mono text-xs sm:text-sm font-bold flex items-center gap-2">
+        <span>✦</span>
+        <span id="y2k-toast-msg">Thông báo</span>
+    </div>
+
+    <script>
+        // ==================== DATA: PART 1 SELF-INTRODUCTION ====================
+        const part1Data = [
+            {
+                q: "1) What is your name? Can you spell it?",
+                vi: "Tên bạn là gì? Bạn có thể đánh vần tên mình không?",
+                ans: "My full name is Nguyễn Văn Thành, and you can call me Thành. I spell my first name T-H-A-N-H.",
+                tip: "Dùng 'My full name is...' cho tên đầy đủ và 'call me...' cho tên gọi ngắn gọn."
+            },
+            {
+                q: "2) Where were you born?",
+                vi: "Bạn sinh ra ở đâu?",
+                ans: "I was born in Nam Định, a peaceful province in the north of Vietnam.",
+                tip: "Luôn dùng thì Quá khứ bị động 'I was born in + tên tỉnh/thành phố'."
+            },
+            {
+                q: "3) When is your birthday?",
+                vi: "Sinh nhật của bạn là khi nào?",
+                ans: "My birthday is on the eighth of July, two thousand and eight.",
+                tip: "Có ngày cụ thể (8/7) bắt buộc dùng giới từ 'on'. Số thứ tự ngày 8 đọc là 'the eighth'."
+            },
+            {
+                q: "4) Where do you live? What is your home/flat/rented house/... address?",
+                vi: "Bạn sống ở đâu? Địa chỉ nhà/phòng trọ/KTX của bạn là gì?",
+                ans: "I currently live in a dormitory in Hanoi, right next to Hanoi University of Culture.",
+                tip: "Ký túc xá là 'dormitory' (hoặc 'dorm'). Ngay cạnh trường dùng 'right next to'."
+            },
+            {
+                q: "5) What is your mobile phone number?",
+                vi: "Số điện thoại di động của bạn là gì?",
+                ans: "My mobile phone number is zero-nine-four-six, six-three-seven, six-two-zero.",
+                tip: "Ngắt nhịp 4 - 3 - 3 số để giám khảo dễ nghe: 0946 - 637 - 620."
+            },
+            {
+                q: "6) What is your email address?",
+                vi: "Địa chỉ email của bạn là gì?",
+                ans: "My email address is thanhvc.huc at gmail dot com.",
+                tip: "Ký tự '.' đọc là 'dot', ký tự '@' đọc là 'at'. (Nếu đuôi email trường thì đọc theo đuôi của bạn)."
+            },
+            {
+                q: "7) How do you go to school?",
+                vi: "Bạn đi học bằng phương tiện gì?",
+                ans: "I walk to school every day because my dormitory is right next to my university.",
+                tip: "Dùng động từ 'walk to school' (đi bộ tới trường). Tránh lỗi sai phổ biến 'by foot'."
+            },
+            {
+                q: "8) How long does it take you?",
+                vi: "Bạn mất bao lâu để đi tới trường?",
+                ans: "It takes me only about one minute to walk from my dorm to the classroom.",
+                tip: "Cấu trúc chuẩn: 'It takes me + thời gian + to V'."
+            },
+            {
+                q: "9) How far is it?",
+                vi: "Từ chỗ ở tới trường bao xa?",
+                ans: "It is very close, less than two hundred meters away from my university.",
+                tip: "Dưới 200m dùng 'less than two hundred meters away'."
+            }
+        ];
+
+        // ==================== DATA: 12 UNITS COMPLETE CURRICULUM ====================
+        const unitsData = [
+            {
+                id: 1,
+                shortTitle: "Unit 1",
+                title: "Unit 1: Mirroring Real Traits — Miêu tả Ngoại hình và Tính cách Thực tế",
+                cueTopic: "Describe a person you know well (e.g., a family member or a close friend).",
+                bullets: [
+                    "Who this person is and how you know them (Người này là ai và bạn quen họ thế nào)",
+                    "What he/she looks like (Ngoại hình của họ trông như thế nào)",
+                    "What clothes he/she usually wears (Trang phục họ thường mặc)",
+                    "And explain what you like about his/her personality (Giải thích điều bạn thích ở tính cách của họ)"
+                ],
+                grammar: [
+                    "<strong>Hiện tại đơn (Present Simple):</strong> Dùng tả ngoại hình, tính cách cố định và thói quen ăn mặc. <em>Nhớ chia động từ ngôi He/She:</em> <code>He is slim</code>, <code>She wears jeans</code>, <code>He has short hair</code>.",
+                    "<strong>Hiện tại tiếp diễn (Present Continuous):</strong> Dùng khi tả trang phục đang mặc tại thời điểm nói hoặc trong một bức ảnh cụ thể: <code>In this photo, she is wearing a green cardigan.</code>",
+                    "<strong>Phân biệt cấu trúc:</strong> <code>What does he look like?</code> (hỏi ngoại hình) ≠ <code>What is he like?</code> (hỏi tính cách)."
+                ],
+                steps: [
+                    { step: "Bước 1: Mở bài (1-2 câu)", guide: "Giới thiệu tên người đó, mối quan hệ và thời gian quen biết.", template: "I would like to talk about my close friend, [Tên]. We met at [nơi quen] and have known each other for [số năm] years." },
+                    { step: "Bước 2: Tả ngoại hình (2 câu)", guide: "Tả chiều cao, vóc dáng (tall, slim, average height) và khuôn mặt/mái tóc.", template: "He/She is quite tall and slim, not overweight at all. He/She has short black hair and a bright, friendly smile." },
+                    { step: "Bước 3: Tả trang phục (2 câu)", guide: "Nêu đồ hay mặc hàng ngày (Present Simple) + 1 câu tả ảnh (Present Continuous).", template: "He/She usually wears simple clothes like jeans, a T-shirt, and trainers. In a photo we took last week, he/she is wearing a green cardigan." },
+                    { step: "Bước 4: Tính cách & Lý do thích (2-3 câu)", guide: "Dùng 2-3 tính từ (friendly, hard-working, generous) + giải thích bằng 'because'.", template: "What I like most about his/her personality is that he/she is very generous and hard-working. Although he/she is a bit talkative, he/she always helps me when I have problems." }
+                ],
+                sampleP2: "I would like to talk about my close friend, Minh. We met at Hanoi University of Culture and have known each other for almost two years. In terms of appearance, Minh is quite tall and slim, not overweight at all. He has short black hair, dark eyes, and a very bright smile. Because we are students, he usually wears casual clothes such as jeans, a plain T-shirt, and comfortable trainers. In fact, in a photo we took at the library yesterday, he is wearing a dark green cardigan and black jeans. What I really like about his personality is that he is extremely friendly, hard-working, and generous. Even though he can be a bit talkative sometimes, he is always willing to listen and help me whenever I feel stressed about studying.",
+                sampleP2Vi: "Tôi muốn kể về người bạn thân của tôi, Minh. Chúng tôi gặp nhau ở ĐH Văn hóa Hà Nội và đã quen nhau gần 2 năm. Về ngoại hình, Minh khá cao và mảnh khảnh, không hề thừa cân. Cậu ấy có tóc đen ngắn, mắt đen và nụ cười rất tươi. Vì là sinh viên nên cậu ấy thường mặc đồ thoải mái như quần jean, áo phông trơn và giày thể thao. Thực tế, trong bức ảnh chúng tôi chụp ở thư viện hôm qua, cậu ấy đang mặc một chiếc áo len cardigan xanh đậm và quần jean đen. Điều tôi thực sự thích ở tính cách cậu ấy là sự thân thiện, chăm chỉ và rộng lượng. Dù đôi lúc cậu ấy hơi nói nhiều một chút, cậu ấy luôn sẵn sàng lắng nghe và giúp đỡ tôi mỗi khi tôi áp lực chuyện học hành.",
+                part3: [
+                    {
+                        q: "Question 1: Do you think online dating is better than traditional dating?",
+                        a: "In my opinion, traditional dating is safer and better than online dating. When you meet someone face-to-face, you can easily see their real personality and body language. Online dating is convenient for busy people, but there are many fake profiles."
+                    },
+                    {
+                        q: "Question 2: Should family members help each other find romantic partners?",
+                        a: "I think it depends on each situation. Family members know us very well, so they can introduce someone trustworthy. However, they should not force us because love must come from personal feelings."
+                    }
+                ],
+                vocab: [
+                    { word: "slim (adj)", meaning: "mảnh khảnh, thon gọn", ex: "She is tall and slim." },
+                    { word: "overweight (adj)", meaning: "hơi thừa cân", ex: "He exercises to avoid being overweight." },
+                    { word: "friendly (adj)", meaning: "thân thiện", ex: "Everyone likes her because she is friendly." },
+                    { word: "hard-working (adj)", meaning: "chăm chỉ", ex: "My roommate is very hard-working." },
+                    { word: "talkative (adj)", meaning: "nói nhiều, hoạt ngôn", ex: "He is a bit talkative when he meets friends." },
+                    { word: "generous (adj)", meaning: "rộng lượng, hào phóng", ex: "She is generous with her time and money." },
+                    { word: "cardigan (n)", meaning: "áo len cài cúc", ex: "She is wearing a warm cardigan." },
+                    { word: "trainers (n)", meaning: "giày thể thao", ex: "I wear trainers to walk to school." }
+                ],
+                starter: "I would like to talk about my close friend, [Name]. We met at [place] and have known each other for [number] years.\nRegarding appearance, he/she is [tall/short] and [slim]. He/She has [short/long] black hair.\nHe/She usually wears [jeans, a T-shirt, and trainers]. In a photo I have, he/she is wearing [a cardigan].\nWhat I like about his/her personality is that he/she is very [friendly] and [hard-working] because [reason]."
+            },
+            {
+                id: 2,
+                shortTitle: "Unit 2",
+                title: "Unit 2: Narrative Flow — Kể lại Kỳ nghỉ và Mô tả Bối cảnh Bức ảnh Kỷ niệm",
+                cueTopic: "Describe a memorable holiday you went on in the past.",
+                bullets: [
+                    "Where and when you went (Bạn đã đi đâu và khi nào)",
+                    "Who you went with (Bạn đã đi cùng với ai)",
+                    "What you did and what the weather was like (Bạn đã làm gì và thời tiết thế nào)",
+                    "And explain why this holiday was memorable to you (Giải thích tại sao kỳ nghỉ này đáng nhớ với bạn)"
+                ],
+                grammar: [
+                    "<strong>Quá khứ đơn (Past Simple):</strong> Dùng kể chuỗi hành động đã kết thúc trong quá khứ: <code>went, stayed, rented, visited, bought, took</code>.",
+                    "<strong>Quá khứ tiếp diễn (Past Continuous):</strong> Dùng tả bối cảnh hoặc hành động đang diễn ra thì có việc khác xen vào: <code>While we were walking on the beach, it suddenly started to rain.</code>",
+                    "<strong>Từ nối câu (Conjunctions):</strong> <code>so</code> (vì vậy), <code>because</code> (bởi vì), <code>although</code> (mặc dù)."
+                ],
+                steps: [
+                    { step: "Bước 1: Địa điểm, thời gian & người đi cùng (2 câu)", guide: "Dùng Past Simple: went to + địa điểm, last summer/year, went with my family/friends.", template: "Last summer, I went on a wonderful holiday to Da Nang with my family. We stayed there for four days." },
+                    { step: "Bước 2: Chỗ ở & Thời tiết (2 câu)", guide: "Dùng từ vựng unit: stayed in a hotel / rented an apartment, sunny, windy, foggy.", template: "We stayed in a small but clean hotel near the beach. The weather was mostly sunny and a bit windy, which was great for outdoor activities." },
+                    { step: "Bước 3: Hoạt động & Bối cảnh kỷ niệm (2-3 câu)", guide: "Kết hợp Past Simple + Past Continuous (While we were...).", template: "During the trip, we went sightseeing, ate fresh seafood, and bought souvenirs. One evening, while we were walking along the bridge, we saw a dragon breathing fire." },
+                    { step: "Bước 4: Lý do đáng nhớ (2 câu)", guide: "Dùng 'because' và 'although' để chốt cảm xúc.", template: "This holiday was truly memorable to me because it was the first time my whole family traveled far together. Although the trip was short, we felt very happy and relaxed." }
+                ],
+                sampleP2: "Last summer, I went on a memorable holiday to Sa Pa with my high school friends. We traveled there by overnight bus and rented a basic wooden homestay in the mountains. On the first day, the weather was quite cold and foggy, so we had to wear warm jackets. However, the next morning, the sun came out and the view was amazing. During the trip, we went sightseeing in local villages, tried delicious grilled food, and bought souvenirs for our families. One afternoon, while we were walking through the terraced fields, we met some friendly local children and took many beautiful photos together. This holiday was really memorable to me because it helped us relax after our difficult exams, and although the weather was a bit cold, we had a lot of fun together.",
+                sampleP2Vi: "Mùa hè năm ngoái, tôi đã có một kỳ nghỉ đáng nhớ ở Sa Pa cùng những người bạn cấp ba. Chúng tôi đi bằng xe khách đêm và thuê một homestay đơn giản trên núi. Ngày đầu tiên, thời tiết khá lạnh và nhiều sương mù, vì vậy chúng tôi phải mặc áo khoác ấm. Tuy nhiên, sáng hôm sau nắng lên và cảnh đẹp tuyệt vời. Trong chuyến đi, chúng tôi đi ngắm cảnh ở các bản làng, thử đồ nướng ngon và mua quà lưu niệm cho gia đình. Một buổi chiều, khi chúng tôi đang đi bộ qua những thửa ruộng bậc thang, chúng tôi gặp vài em nhỏ địa phương thân thiện và chụp rất nhiều ảnh đẹp cùng nhau. Kỳ nghỉ này thực sự đáng nhớ vì nó giúp chúng tôi thư giãn sau kỳ thi căng thẳng, và dù thời tiết hơi lạnh, chúng tôi đã có rất nhiều niềm vui.",
+                part3: [
+                    {
+                        q: "Question 1: What are the advantages of taking photos while on holiday?",
+                        a: "Taking photos helps us keep beautiful memories of the places we visit and the people we meet. Besides, we can share those moments with our family and friends on social media."
+                    },
+                    {
+                        q: "Question 2: Is it better to go on holiday with family or with friends?",
+                        a: "I think both have good points, but going with friends is more exciting for young people. With friends, we can try adventurous activities and stay up late, whereas family trips are usually quieter and more relaxing."
+                    }
+                ],
+                vocab: [
+                    { word: "stay in a hotel", meaning: "ở khách sạn", ex: "We stayed in a comfortable hotel." },
+                    { word: "rent an apartment", meaning: "thuê căn hộ", ex: "They rented an apartment near the sea." },
+                    { word: "buy souvenirs", meaning: "mua quà lưu niệm", ex: "I bought souvenirs for my parents." },
+                    { word: "go sightseeing", meaning: "đi ngắm cảnh", ex: "We spent the morning going sightseeing." },
+                    { word: "luxurious / basic (adj)", meaning: "sang trọng / đơn giản", ex: "The room was basic but very clean." },
+                    { word: "windy / foggy (adj)", meaning: "nhiều gió / nhiều sương mù", ex: "It was too foggy to see the mountain." }
+                ],
+                starter: "Last [summer/year], I went on a memorable holiday to [place] with [who].\nWe stayed in a [hotel/homestay] and the weather was [sunny/windy/foggy].\nDuring the trip, we [went sightseeing] and [bought souvenirs]. While we were [walking/visiting...], we saw [something special].\nThis holiday was memorable to me because [reason], although [small problem]."
+            },
+            {
+                id: 3,
+                shortTitle: "Unit 3",
+                title: "Unit 3: Structured Horizons — Trình bày Dự định và Lịch trình Tương lai",
+                cueTopic: "Describe a busy or important day you have planned in the future.",
+                bullets: [
+                    "What day it is and what you have planned (Đó là ngày nào và bạn đã lên kế hoạch gì)",
+                    "Who you are meeting or going with (Bạn sẽ gặp hoặc đi cùng ai)",
+                    "What arrangements you need to make (Bạn cần sắp xếp/chuẩn bị những gì)",
+                    "And explain how you feel about this busy day (Giải thích cảm xúc của bạn về ngày bận rộn này)"
+                ],
+                grammar: [
+                    "<strong>Hiện tại tiếp diễn mang nghĩa tương lai (Future Arrangements):</strong> Dùng cho lịch hẹn đã chốt giờ, địa điểm với người khác: <code>I'm having a meeting with my teacher at 9:00 AM.</code>",
+                    "<strong>Be going to + V:</strong> Dùng cho dự định cá nhân hoặc dự đoán có cơ sở: <code>I'm going to prepare my slides tonight.</code>",
+                    "<strong>Giới từ với Arrive:</strong> <code>arrive at + địa điểm nhỏ</code> (arrive at the station) vs <code>arrive in + thành phố/quốc gia</code> (arrive in Hanoi)."
+                ],
+                steps: [
+                    { step: "Bước 1: Ngày nào & Tổng quan kế hoạch (2 câu)", guide: "Nêu rõ ngày (next Monday / this Friday) và mục đích chính.", template: "Next Monday is going to be a very busy and important day for me because I have a big presentation at my university." },
+                    { step: "Bước 2: Lịch trình chi tiết & Người gặp (2-3 câu)", guide: "Dùng Present Continuous cho giờ hẹn cụ thể (at 8 AM, at 12 PM).", template: "In the morning, I am arriving at the university hall at 7:30 AM. At 9:00 AM, I am giving a presentation with my group. At noon, I am having lunch with my classmates." },
+                    { step: "Bước 3: Sự chuẩn bị / Sắp xếp cần làm (2 câu)", guide: "Dùng 'be going to' hoặc 'need to arrange'.", template: "To get ready for this day, I am going to check my calendar tonight and arrange all my documents carefully." },
+                    { step: "Bước 4: Cảm xúc của bạn (1-2 câu)", guide: "Dùng tính từ cảm xúc (nervous, excited, confident).", template: "I feel a bit nervous right now, but I am also excited because I have prepared very well." }
+                ],
+                sampleP2: "Next Monday is going to be an extremely busy and important day for me because I am joining a student conference at Hanoi University of Culture. According to my calendar, I am arriving at the main hall at 7:30 in the morning to check the sound system. At 9:00 AM, I am having a meeting with my team members, and then we are presenting our project about the environment. At 12:30 PM, I am having lunch with my close friends at a restaurant near our dormitory. To make sure everything goes smoothly, I need to arrange my notes and print the handouts tonight. I am also going to set two alarms so I won't be late. Honestly, I feel a bit nervous about speaking in front of many people, but I am also excited to share our ideas.",
+                sampleP2Vi: "Thứ Hai tuần tới sẽ là một ngày cực kỳ bận rộn và quan trọng với tôi vì tôi sẽ tham gia một hội nghị sinh viên tại ĐH Văn hóa Hà Nội. Theo lịch trình, tôi sẽ có mặt tại hội trường chính lúc 7:30 sáng để kiểm tra âm thanh. Lúc 9:00 sáng, tôi họp với các thành viên nhóm, và sau đó chúng tôi thuyết trình dự án về môi trường. Lúc 12:30 trưa, tôi ăn trưa cùng bạn thân tại một quán ăn gần KTX. Để đảm bảo mọi thứ suôn sẻ, tối nay tôi cần sắp xếp lại ghi chú và in tài liệu phát tay. Tôi cũng định đặt hai báo thức để không bị muộn. Thành thật mà nói, tôi thấy hơi hồi hộp khi nói trước đám đông, nhưng tôi cũng rất hào hứng được chia sẻ ý tưởng của nhóm.",
+                part3: [
+                    {
+                        q: "Question 1: How important is it for people to be organized in their daily lives?",
+                        a: "Being organized is very important because it helps people save time and reduce stress. When you plan your schedule clearly, you rarely miss deadlines or forget important meetings."
+                    },
+                    {
+                        q: "Question 2: Do you think technology makes people more organized or more distracted?",
+                        a: "I think it does both, depending on how we use it. Calendar apps and reminders make us more organized, but social media notifications can easily distract us from our work."
+                    }
+                ],
+                vocab: [
+                    { word: "have a meeting", meaning: "có cuộc họp", ex: "I'm having a meeting at 10 AM." },
+                    { word: "go to a conference", meaning: "đi dự hội nghị", ex: "He is going to a science conference." },
+                    { word: "calendar (n)", meaning: "lịch trình", ex: "Let me check my calendar first." },
+                    { word: "arrange (v)", meaning: "sắp xếp, thu xếp", ex: "We need to arrange a time to meet." },
+                    { word: "arrive at / arrive in", meaning: "đến (nhà ga/trường) / đến (thành phố)", ex: "She will arrive at the station at 6 PM." }
+                ],
+                starter: "Next [Monday/Friday] is going to be a very busy day for me.\nIn the morning, I am arriving at [place] at [time]. At [time], I am meeting [who] to [do what].\nBefore that day, I am going to arrange [what you prepare] and check my calendar.\nI feel a bit [nervous/tired], but I am also excited because [reason]."
+            },
+            {
+                id: 4,
+                shortTitle: "Unit 4",
+                title: "Unit 4: Unveiling Household Dynamics — Công việc Nhà & Mua sắm",
+                cueTopic: "Describe a shopping experience or a routine day at your home.",
+                bullets: [
+                    "What typical housework or shopping you have to do (Việc nhà hoặc việc mua sắm thường làm)",
+                    "Who usually helps you with these things (Ai thường giúp bạn làm những việc này)",
+                    "What tasks you have already finished today (Những việc bạn đã hoàn thành xong hôm nay)",
+                    "And explain whether you enjoy doing these routines or not (Giải thích bạn có thích làm những việc này không)"
+                ],
+                grammar: [
+                    "<strong>Hiện tại hoàn thành (Present Perfect) với 'already', 'just', 'yet':</strong> Dùng khi không có mốc giờ cụ thể tính đến hiện tại: <code>I have already tidied my room.</code> / <code>I haven't done the shopping yet.</code>",
+                    "<strong>Quá khứ đơn (Past Simple):</strong> Dùng khi có mốc thời gian rõ ràng trong quá khứ: <code>I bought this shirt three weeks ago.</code>",
+                    "<strong>Cụm từ cố định:</strong> <code>do the ironing</code>, <code>do the shopping</code>, <code>make the bed</code> (chú ý phân biệt <em>do</em> và <em>make</em>)."
+                ],
+                steps: [
+                    { step: "Bước 1: Việc nhà / Mua sắm thường làm (2 câu)", guide: "Dùng Present Simple: Every day / On weekends, I have to + V.", template: "Living in a student dormitory, I have to do several daily chores such as making the bed, tidying the room, and doing the shopping for food." },
+                    { step: "Bước 2: Người giúp đỡ (2 câu)", guide: "Nói về bạn cùng phòng (roommate) hoặc người thân.", template: "Fortunately, my roommates usually help me with these tasks. We divide the housework equally so nobody feels too tired." },
+                    { step: "Bước 3: Việc đã làm xong hôm nay (2-3 câu)", guide: "BẮT BUỘC dùng Present Perfect với 'already / just / yet' + 1 câu Past Simple nếu nhắc đồ đã mua.", template: "Today is Sunday, so I have already made my bed and tidied my desk. I have just done the shopping at a local supermarket, where I kept the receipt carefully. However, I haven't done the ironing yet." },
+                    { step: "Bước 4: Có thích không & Lý do (2 câu)", guide: "Nêu quan điểm rõ ràng + lý do.", template: "Honestly, I quite enjoy doing these routines because a clean room helps me study better and feel more comfortable." }
+                ],
+                sampleP2: "Today, I would like to talk about a typical routine day at my dormitory. Because I live away from my parents, I have to do several household chores by myself, such as making the bed, tidying the room, washing clothes, and doing the shopping for daily necessities. Fortunately, my roommates are very supportive and usually help me clean the floor and take out the trash. So far today, I have already made my bed and tidied my study corner. I have also just been to the supermarket near my school to buy some fruit and snacks. At the checkout, I paid by QR code and kept the receipt. However, I haven't done the ironing yet because I plan to do it tonight. Although housework takes some time, I actually enjoy doing it because living in a neat space helps me relax and focus on my studies.",
+                sampleP2Vi: "Hôm nay, tôi muốn kể về một ngày sinh hoạt thường nhật tại ký túc xá của tôi. Vì sống xa bố mẹ, tôi phải tự làm nhiều việc nhà như dọn giường, dọn phòng, giặt quần áo và đi mua sắm đồ dùng hàng ngày. May mắn thay, các bạn cùng phòng rất nhiệt tình và thường giúp tôi lau sàn, đổ rác. Tính đến hiện tại hôm nay, tôi đã dọn giường và sắp xếp góc học tập xong rồi. Tôi cũng vừa đi siêu thị gần trường để mua ít trái cây và đồ ăn vặt. Ở quầy thanh toán, tôi trả bằng mã QR và giữ lại hóa đơn. Tuy nhiên, tôi vẫn chưa ủi đồ vì dự định tối nay mới làm. Dù việc nhà tốn chút thời gian, tôi thực sự thích làm vì sống trong không gian gọn gàng giúp tôi thư giãn và tập trung học tập hơn.",
+                part3: [
+                    {
+                        q: "Question 1: Why do some people feel the need to post only positive or fake things on social media?",
+                        a: "Many people want to look successful and happy in front of others. They are afraid of being judged if they show their boring daily chores or real problems."
+                    },
+                    {
+                        q: "Question 2: Do you think doing housework can be a good substitute for regular exercise?",
+                        a: "It can help a little bit because cleaning the house or carrying groceries burns some calories. However, it cannot completely replace regular exercise like running or playing sports."
+                    }
+                ],
+                vocab: [
+                    { word: "make the bed", meaning: "dọn giường", ex: "I always make the bed after waking up." },
+                    { word: "tidy the room", meaning: "dọn dẹp phòng", ex: "We tidy the room every Sunday." },
+                    { word: "do the ironing", meaning: "ủi / là quần áo", ex: "I haven't done the ironing yet." },
+                    { word: "do the shopping", meaning: "đi chợ / mua sắm", ex: "My mom does the shopping on weekends." },
+                    { word: "try on clothes", meaning: "thử quần áo", ex: "I tried on two jackets before buying one." },
+                    { word: "checkout / keep a receipt", meaning: "quầy thanh toán / giữ hóa đơn", ex: "Always keep a receipt at the checkout." }
+                ],
+                starter: "At my home/dormitory, I usually have to do chores like [making the bed], [tidying the room], and [doing the shopping].\nUsually, [my roommate/mother] helps me with these things.\nToday, I have already [tidied my room] and I have just [done the shopping], but I haven't [done the ironing] yet.\nI [enjoy / don't enjoy] doing these routines because [reason]."
+            },
+            {
+                id: 5,
+                shortTitle: "Unit 5",
+                title: "Unit 5: Navigating Impatient Cities — Nhịp sống Đô thị & Thành phố Yêu thích",
+                cueTopic: "Describe a city or a town you have visited and liked.",
+                bullets: [
+                    "Where it is and how big it is (Thành phố đó ở đâu và lớn cỡ nào)",
+                    "What the city is famous for (Thành phố đó nổi tiếng về điều gì)",
+                    "How the transport or life there is different from your hometown (Giao thông hoặc cuộc sống ở đó khác quê bạn thế nào)",
+                    "And explain why you think it is the best place to visit (Giải thích tại sao bạn nghĩ đó là nơi tuyệt nhất để tham quan)"
+                ],
+                grammar: [
+                    "<strong>So sánh hơn & So sánh nhất (Comparatives & Superlatives):</strong> <code>noisier than</code>, <code>more exciting than</code>, <code>the most beautiful city</code>.",
+                    "<strong>Lượng từ 'too much', 'too many', 'enough':</strong> <code>too many cars</code> (đếm được số nhiều), <code>too much traffic/noise</code> (không đếm được), <code>enough parks</code> (đủ).",
+                    "<strong>Hiện tại hoàn thành cho trải nghiệm:</strong> <code>I have visited Da Nang twice.</code>"
+                ],
+                steps: [
+                    { step: "Bước 1: Tên thành phố, vị trí & quy mô (2 câu)", guide: "Nêu vị trí (in central/northern Vietnam) và quy mô.", template: "A city that I have visited and really liked is Da Nang, which is a large coastal city in central Vietnam." },
+                    { step: "Bước 2: Nổi tiếng về gì (2 câu)", guide: "Dùng 'famous for' + danh từ/V-ing (bridges, clean beaches, friendly people).", template: "It is famous for its modern bridges, beautiful beaches, and delicious local food. The people there are also very friendly and helpful." },
+                    { step: "Bước 3: So sánh với quê hương (2-3 câu)", guide: "Dùng so sánh hơn (more... than, -er than) và 'too many / too much'.", template: "Life in Da Nang is much more exciting than in my hometown. The public transport is convenient, and unlike bigger cities like Hanoi, it doesn't have too many cars or too much pollution." },
+                    { step: "Bước 4: Tại sao là nơi tuyệt nhất để thăm (2 câu)", guide: "Dùng so sánh nhất (the best place).", template: "I think Da Nang is the best place to visit because it has both stunning nature and modern life, so tourists never feel bored." }
+                ],
+                sampleP2: "A city that I have visited and really liked is Da Nang, which is one of the largest and cleanest cities in central Vietnam. It is very famous for its modern bridges, such as the Dragon Bridge, as well as its long sandy beaches and fresh seafood. Compared to my hometown in Nam Định, life in Da Nang is much faster and more exciting. There are more entertainment centers and restaurants for young people. However, compared to Hanoi, Da Nang is less crowded and doesn't have too many motorbikes or too much air pollution, so the air feels fresher. The public transport there is also very easy to use. In my opinion, Da Nang is the best place to visit in Vietnam because it combines beautiful nature, friendly people, and a very comfortable lifestyle.",
+                sampleP2Vi: "Một thành phố mà tôi từng đến thăm và thực sự yêu thích là Đà Nẵng, một trong những thành phố lớn và sạch nhất miền Trung Việt Nam. Nơi đây rất nổi tiếng với những cây cầu hiện đại như Cầu Rồng, cũng như những bãi biển cát dài và hải sản tươi ngon. So với quê hương Nam Định của tôi, cuộc sống ở Đà Nẵng sôi động và thú vị hơn nhiều. Có nhiều trung tâm giải trí và nhà hàng cho giới trẻ hơn. Tuy nhiên, so với Hà Nội, Đà Nẵng ít đông đúc hơn và không có quá nhiều xe máy hay quá nhiều ô nhiễm không khí, nên không khí trong lành hơn. Phương tiện công cộng ở đó cũng rất dễ sử dụng. Theo tôi, Đà Nẵng là nơi tuyệt nhất để tham quan ở Việt Nam vì nó kết hợp thiên nhiên tươi đẹp, con người thân thiện và lối sống rất thoải mái.",
+                part3: [
+                    {
+                        q: "Question 1: How has modern technology made people more impatient in cities?",
+                        a: "Modern technology gives us everything very quickly, like fast food delivery and instant messages. As a result, people in cities get angry easily when they have to wait in traffic or stand in a slow queue."
+                    },
+                    {
+                        q: "Question 2: What factors influence the level of honesty in different societies?",
+                        a: "I think education from a young age and strict laws are the biggest factors. When people are taught to respect others and know there are clear rules, society becomes more honest."
+                    }
+                ],
+                vocab: [
+                    { word: "cathedral / castle / bridge", meaning: "nhà thờ lớn / lâu đài / cây cầu", ex: "The city has a famous stone bridge." },
+                    { word: "crowded (adj)", meaning: "đông đúc", ex: "The city center is very crowded at night." },
+                    { word: "polluted (adj)", meaning: "bị ô nhiễm", ex: "Too many cars make the air polluted." },
+                    { word: "public transport", meaning: "phương tiện công cộng", ex: "Public transport is cheap and convenient." },
+                    { word: "too many / too much", meaning: "quá nhiều (đếm được / không đếm được)", ex: "There is too much traffic during rush hour." }
+                ],
+                starter: "A city I have visited and liked is [City Name], which is located in [region].\nIt is famous for its [bridges/beaches/food] and [friendly] people.\nCompared to my hometown, life there is [more exciting / busier] than my hometown, and it doesn't have too many [cars] or too much [pollution].\nI think it is the best place to visit because [reason]."
+            },
+            {
+                id: 6,
+                shortTitle: "Unit 6",
+                title: "Unit 6: Embracing Defensive Pessimism — Tư duy Phòng thủ & Giấc mơ / Hy vọng",
+                cueTopic: "Describe a memorable dream you had, or a hope/promise you made for the future.",
+                bullets: [
+                    "What the dream or promise was about (Giấc mơ hoặc lời hứa đó về điều gì)",
+                    "When you had it / made it (Bạn mơ thấy hoặc đưa ra lời hứa đó khi nào)",
+                    "How you felt after that (Bạn cảm thấy thế nào sau đó)",
+                    "And explain why this dream or promise is important to you (Giải thích tại sao giấc mơ/lời hứa này quan trọng với bạn)"
+                ],
+                grammar: [
+                    "<strong>Modifiers (Từ bổ nghĩa mức độ):</strong> <code>incredibly</code> (cực kỳ), <code>really / very</code> (rất), <code>quite</code> (khá), <code>a bit</code> (hơi) + Tính từ.",
+                    "<strong>Will / Won't + V:</strong> Dùng để đưa ra lời hứa hoặc dự đoán tương lai: <code>I promise I will study harder.</code> / <code>I won't give up.</code>"
+                ],
+                steps: [
+                    { step: "Bước 1: Giới thiệu giấc mơ hoặc lời hứa (2 câu)", guide: "Chọn kể về lời hứa/mục tiêu tương lai (dễ viết và logic hơn giấc mơ).", template: "Today I want to talk about an important promise I made to myself, which is to pass my English exam with a high score and graduate on time." },
+                    { step: "Bước 2: Thời điểm đưa ra lời hứa (2 câu)", guide: "Dùng Past Simple (last month / when I started university).", template: "I made this promise a few months ago when I realized my English grammar was a bit weak." },
+                    { step: "Bước 3: Cảm xúc & Kế hoạch hành động (2-3 câu)", guide: "Dùng modifiers (a bit worried, quite confident, really determined) + 'will / won't'.", template: "At first, I felt a bit worried because I might fail if I didn't practice. However, I promised myself that I will study every day and I won't be lazy anymore." },
+                    { step: "Bước 4: Tại sao quan trọng (2 câu)", guide: "Giải thích ý nghĩa đối với tương lai.", template: "This promise is incredibly important to me because good English skills will help me find a better job in the future." }
+                ],
+                sampleP2: "Today, I would like to share a very important promise that I made to myself for the future. It is a promise to improve my English skills and pass my upcoming exam with a score of at least 7.0. I made this promise last month after taking a practice test and realizing that I still made quite a few grammar mistakes. Honestly, at that moment, I felt a bit disappointed and worried. However, instead of being a pessimist, I decided to use positive thinking to prepare carefully. I promised myself that I will practice writing and speaking for one hour every evening, and I won't give up even when the lessons are difficult. This promise is incredibly important to me because passing the exam will make my parents proud and open up many good career opportunities for me after university.",
+                sampleP2Vi: "Hôm nay, tôi muốn chia sẻ một lời hứa rất quan trọng mà tôi đã tự hứa với bản thân cho tương lai. Đó là lời hứa cải thiện kỹ năng tiếng Anh và vượt qua kỳ thi sắp tới với số điểm ít nhất là 7.0. Tôi đã đưa ra lời hứa này vào tháng trước sau khi làm một bài kiểm tra thử và nhận ra mình vẫn mắc khá nhiều lỗi ngữ pháp. Thành thật mà nói, lúc đó tôi cảm thấy hơi thất vọng và lo lắng. Tuy nhiên, thay vì bi quan, tôi quyết định dùng tư duy tích cực để chuẩn bị kỹ lưỡng. Tôi tự hứa rằng mình sẽ luyện viết và nói một tiếng mỗi tối, và tôi sẽ không bỏ cuộc ngay cả khi bài học khó. Lời hứa này cực kỳ quan trọng với tôi vì đỗ kỳ thi sẽ làm bố mẹ tự hào và mở ra nhiều cơ hội nghề nghiệp tốt sau khi ra trường.",
+                part3: [
+                    {
+                        q: "Question 1: Why do some psychologists believe that negative thinking can actually be positive?",
+                        a: "Because when people think about what could go wrong, they prepare more carefully to avoid failure. This is called defensive pessimism, and it helps people stay calm and ready for problems."
+                    },
+                    {
+                        q: "Question 2: Do you believe that our dreams can predict or reflect our real-life problems?",
+                        a: "I don't think dreams can predict the future, but they definitely reflect our daily stress. For example, when students worry too much about an exam, they often dream about failing it."
+                    }
+                ],
+                vocab: [
+                    { word: "dream about / promise (v)", meaning: "mơ về / hứa", ex: "I promise I will try my best." },
+                    { word: "pass an exam / fail (v)", meaning: "đỗ kỳ thi / trượt", ex: "He studied hard to pass the exam." },
+                    { word: "optimist / pessimist (n)", meaning: "người lạc quan / người bi quan", ex: "She is always an optimist." },
+                    { word: "positive thinking", meaning: "tư duy tích cực", ex: "Positive thinking helps reduce stress." },
+                    { word: "incredibly / quite / a bit", meaning: "cực kỳ / khá / hơi (từ chỉ mức độ)", ex: "The test was quite difficult, so I felt a bit nervous." }
+                ],
+                starter: "I would like to talk about an important promise I made to myself, which is to [pass my exam / improve my English].\nI made this promise [last month / when I started college].\nAfter that, I felt [a bit worried] at first, but now I feel [quite confident]. I promise I will [study every day] and I won't [give up].\nThis promise is incredibly important to me because [reason]."
+            },
+            {
+                id: 7,
+                shortTitle: "Unit 7",
+                title: "Unit 7: Rules of Engagement — Quy tắc Công sở, Trường học & Học Ngoại ngữ",
+                cueTopic: "Describe a time you started a new job, a new school, or a new language course.",
+                bullets: [
+                    "What the job, school, or course was (Đó là công việc, ngôi trường hay khóa học nào)",
+                    "What you had to do on the first day (Bạn đã phải làm gì vào ngày đầu tiên)",
+                    "What rules you had to follow there (Những quy tắc bạn phải tuân theo ở đó)",
+                    "And explain how you felt and how you survived the first day (Giải thích cảm xúc và cách bạn vượt qua ngày đầu tiên)"
+                ],
+                grammar: [
+                    "<strong>Have to / Had to (bắt buộc) vs Don't have to (không cần thiết):</strong> Ở quá khứ dùng <code>had to + V</code> (phải làm gì).",
+                    "<strong>Must / Mustn't (cấm đoán/bắt buộc):</strong> <code>You mustn't use your phone in class.</code>",
+                    "<strong>Verb + to V vs Verb + V-ing:</strong> <code>plan to, need to, try to, want to</code> vs <code>enjoy, mind, finish, hate + V-ing</code>."
+                ],
+                steps: [
+                    { step: "Bước 1: Ngôi trường / Khóa học nào & Khi nào (2 câu)", guide: "Kể về ngày đầu nhập học ĐH Văn hóa Hà Nội hoặc lớp tiếng Anh.", template: "I remember clearly when I started my first day at Hanoi University of Culture last September." },
+                    { step: "Bước 2: Việc phải làm ngày đầu tiên (2 câu)", guide: "Dùng 'had to + V' và 'tried to + V'.", template: "On the first day, I had to wake up early, wear smart clothes, and attend an orientation meeting. I also tried to talk to new classmates to make a good impression." },
+                    { step: "Bước 3: Quy tắc phải tuân theo (2-3 câu)", guide: "Dùng 'had to' và 'mustn't'.", template: "There were several strict rules we had to follow. For example, students had to arrive on time, and we mustn't use mobile phones or take photos during lectures without permission." },
+                    { step: "Bước 4: Cảm xúc & Cách vượt qua (2 câu)", guide: "Dùng 'enjoy + V-ing' hoặc 'ask for help'.", template: "At first, I felt shy, so I decided to ask for help from senior students. Finally, I survived the day and really enjoyed meeting new friends." }
+                ],
+                sampleP2: "I would like to talk about the time I started my first year at Hanoi University of Culture a few months ago. On the very first day, I had to wake up early and wear smart clothes because I wanted to make a good impression on my teachers and new classmates. When I arrived at the campus, I had to find my classroom and register my student information. Like any university, there were strict rules we had to follow. For instance, students had to turn off their phones during lessons, and we mustn't be late for morning classes. Honestly, I felt quite nervous at first because everything was unfamiliar. To survive the first day, I tried to smile, ask for help from friendly senior students, and take notes carefully. By the end of the day, I felt much more confident and really enjoyed starting my university life.",
+                sampleP2Vi: "Tôi muốn kể về lần tôi bắt đầu năm nhất tại Đại học Văn hóa Hà Nội cách đây vài tháng. Ngay ngày đầu tiên, tôi đã phải dậy sớm và mặc trang phục lịch sự vì tôi muốn tạo ấn tượng tốt với thầy cô và các bạn mới. Khi đến trường, tôi phải tìm phòng học và đăng ký thông tin sinh viên. Giống như mọi trường đại học, có những quy tắc nghiêm ngặt chúng tôi phải tuân theo. Ví dụ, sinh viên phải tắt điện thoại trong giờ học và không được đi muộn các tiết buổi sáng. Thành thật mà nói, ban đầu tôi thấy khá hồi hộp vì mọi thứ đều xa lạ. Để vượt qua ngày đầu tiên, tôi cố gắng mỉm cười, nhờ các anh chị khóa trên thân thiện giúp đỡ và ghi chép cẩn thận. Đến cuối ngày, tôi thấy tự tin hơn nhiều và thực sự thích thú khi bắt đầu cuộc sống sinh viên.",
+                part3: [
+                    {
+                        q: "Question 1: Why do many native speakers of English lack motivation to learn foreign languages?",
+                        a: "Because English is already an international language used almost everywhere in business, travel, and the internet. Therefore, many native speakers feel they don't need to learn another language to communicate."
+                    },
+                    {
+                        q: "Question 2: How can technology help or hinder the process of language learning?",
+                        a: "Technology helps us a lot through online dictionaries, pronunciation apps, and videos. However, it can hinder learning if students rely too much on translation tools instead of thinking by themselves."
+                    }
+                ],
+                vocab: [
+                    { word: "make a good impression", meaning: "tạo ấn tượng tốt", ex: "He dressed neatly to make a good impression." },
+                    { word: "solve a problem / ask for help", meaning: "giải quyết vấn đề / yêu cầu giúp đỡ", ex: "Don't be afraid to ask for help." },
+                    { word: "turn off your phone", meaning: "tắt điện thoại", ex: "You must turn off your phone in the exam." },
+                    { word: "smart clothes", meaning: "trang phục lịch sự, gọn gàng", ex: "We had to wear smart clothes on the first day." },
+                    { word: "had to / mustn't", meaning: "đã phải / cấm không được", ex: "We had to follow all the school rules." }
+                ],
+                starter: "I remember when I started [my new university / an English course] [time ago].\nOn the first day, I had to [wear smart clothes] and I tried to [make a good impression].\nThere were some rules we had to follow: we had to [arrive on time], and we mustn't [use phones in class].\nAt first I felt [nervous], so I decided to [ask for help], and I really enjoyed [meeting new people]."
+            },
+            {
+                id: 8,
+                shortTitle: "Unit 8",
+                title: "Unit 8: Decisions Under Pressure — Cho lời Khuyên & Định luật Murphy",
+                cueTopic: "Describe a time you gave advice to a friend, or received advice from someone.",
+                bullets: [
+                    "Who you gave advice to, or who gave advice to you (Bạn khuyên ai, hoặc ai đã khuyên bạn)",
+                    "What the problem was (Vấn đề lúc đó là gì)",
+                    "What advice was given (Lời khuyên nào đã được đưa ra)",
+                    "And explain if you (or your friend) followed the advice and what happened (Giải thích bạn/bạn của bạn có nghe theo không và kết quả thế nào)"
+                ],
+                grammar: [
+                    "<strong>Câu điều kiện loại 1 (First Conditional):</strong> <code>If + Hiện tại đơn, S + will + V</code>. Ví dụ: <code>If you manage your money well, you won't need to borrow money.</code>",
+                    "<strong>Đưa lời khuyên:</strong> <code>should / shouldn't + V nguyên mẫu</code>.",
+                    "<strong>Phân biệt cặp từ dễ nhầm:</strong> <code>borrow</code> (mượn từ ai) ≠ <code>lend</code> (cho ai mượn); <code>hope</code> (hy vọng) ≠ <code>expect</code> (mong đợi có cơ sở); <code>win</code> (thắng giải) ≠ <code>earn</code> (kiếm tiền/lương)."
+                ],
+                steps: [
+                    { step: "Bước 1: Ai & Vấn đề gì (2 câu)", guide: "Kể về một người bạn gặp khó khăn (thi trượt, hết tiền, hoặc áp lực học tập).", template: "Last semester, I gave some useful advice to my roommate, Nam, when he was having trouble managing his monthly allowance." },
+                    { step: "Bước 2: Chi tiết vấn đề (2 câu)", guide: "Dùng Past Simple + từ vựng unit (spend too much, borrow money).", template: "He spent too much money on online shopping and eating out, so he had to borrow money from friends at the end of every month." },
+                    { step: "Bước 3: Lời khuyên đưa ra (2-3 câu)", guide: "BẮT BUỘC dùng 'should / shouldn't' và 'If + Present Simple, will + V'.", template: "I told him the truth and said that he shouldn't buy unnecessary things. I advised him: 'If you write down your daily expenses, you will save enough money.'" },
+                    { step: "Bước 4: Kết quả sau khi làm theo (2 câu)", guide: "Kể kết quả tích cực.", template: "Fortunately, he followed my advice. After two months, he stopped borrowing money and even saved some for emergencies." }
+                ],
+                sampleP2: "Last semester, I gave some helpful advice to my roommate, Nam, when he was facing a financial problem. Because he had just started living away from home, he didn't know how to manage his money well. He often bought expensive clothes online, so he always ran out of cash and had to borrow money from me at the end of the month. One evening, I decided to tell him the truth about his habit. I told him that he shouldn't spend money on things he didn't really need, and he should cook at our dormitory instead of eating out every day. I also said, 'If you make a weekly budget, you will have enough money until the end of the month.' Fortunately, Nam listened to me and followed my advice. Since then, he has become much more careful with his spending and never needs to borrow money anymore.",
+                sampleP2Vi: "Học kỳ trước, tôi đã đưa ra một lời khuyên hữu ích cho bạn cùng phòng của tôi, Nam, khi cậu ấy gặp rắc rối về tài chính. Vì mới bắt đầu sống xa nhà, cậu ấy chưa biết cách quản lý tiền bạc tốt. Cậu ấy thường mua quần áo đắt tiền trên mạng, nên lúc nào cũng hết tiền mặt và phải mượn tiền tôi vào cuối tháng. Một buổi tối, tôi quyết định nói thật với cậu ấy về thói quen này. Tôi bảo cậu ấy không nên tiêu tiền vào những thứ không thực sự cần thiết, và nên nấu ăn ở KTX thay vì ăn ngoài mỗi ngày. Tôi cũng nói: 'Nếu cậu lập ngân sách hàng tuần, cậu sẽ có đủ tiền đến cuối tháng.' May mắn thay, Nam đã lắng nghe và làm theo lời khuyên của tôi. Từ đó, cậu ấy chi tiêu cẩn thận hơn nhiều và không bao giờ phải mượn tiền nữa.",
+                part3: [
+                    {
+                        q: "Question 1: Do you believe in Murphy's Law, that if something can go wrong, it will go wrong?",
+                        a: "Sometimes it feels true, especially when we are in a hurry, like dropping bread butter-side down or missing a bus when we are already late. However, I think it just reminds us to plan carefully."
+                    },
+                    {
+                        q: "Question 2: Is it always a good idea to tell the absolute truth to your friends?",
+                        a: "Honesty is important in friendship, so we should tell the truth about serious matters. However, we should speak politely so we don't hurt our friends' feelings."
+                    }
+                ],
+                vocab: [
+                    { word: "tell the truth", meaning: "nói sự thật", ex: "Good friends always tell the truth." },
+                    { word: "borrow / lend money", meaning: "mượn tiền / cho mượn tiền", ex: "Never borrow money unless you really need to." },
+                    { word: "expect / hope (v)", meaning: "mong đợi / hy vọng", ex: "I hope he will follow my advice." },
+                    { word: "earn a salary", meaning: "kiếm lương", ex: "Students can do part-time jobs to earn a small salary." },
+                    { word: "should / shouldn't", meaning: "nên / không nên", ex: "You shouldn't worry too much." }
+                ],
+                starter: "Last [month/semester], I gave some advice to [my friend], who had a problem with [money/studying].\nThe problem was that he/she [spent too much / failed a test].\nI told him/her that he/she should [do something] and shouldn't [do something]. I also said: 'If you [Present Simple], you will [V].'\nFortunately, he/she followed my advice, and [what happened]."
+            },
+            {
+                id: 9,
+                shortTitle: "Unit 9",
+                title: "Unit 9: Rational and Irrational Fears — Tiểu sử Danh nhân & Người Ngưỡng mộ",
+                cueTopic: "Describe a person you admire (still alive) and their life story.",
+                bullets: [
+                    "Who this person is and how you know them (Người này là ai và bạn biết họ qua đâu)",
+                    "Where and when he/she was born, and what he/she did in the past (Họ sinh ở đâu, khi nào và đã làm gì trong quá khứ)",
+                    "How long he/she has lived or worked in their career (Họ đã sống hoặc làm việc trong sự nghiệp bao lâu)",
+                    "And explain why you admire this person's life (Giải thích tại sao bạn ngưỡng mộ cuộc đời của người này)"
+                ],
+                grammar: [
+                    "<strong>Quá khứ đơn (Past Simple):</strong> Dùng cho sự kiện đã chấm dứt trong quá khứ: <code>was born in 1965</code>, <code>went to school</code>, <code>started his career</code>.",
+                    "<strong>Hiện tại hoàn thành (Present Perfect) với 'for / since':</strong> Dùng cho hành động bắt đầu ở quá khứ kéo dài đến hiện tại (vì người này vẫn còn sống!): <code>He has worked as a teacher for 20 years / since 2005.</code>"
+                ],
+                steps: [
+                    { step: "Bước 1: Người bạn ngưỡng mộ là ai (2 câu)", guide: "Chọn người còn sống (ví dụ: bố/mẹ, thầy cô, hoặc người nổi tiếng như Sơn Tùng M-TP / Đen Vâu / Lionel Messi).", template: "A person who is still alive and whom I deeply admire is Đen Vâu, a very famous Vietnamese rapper and songwriter." },
+                    { step: "Bước 2: Nơi sinh & Quá khứ (2-3 câu)", guide: "BẮT BUỘC dùng Past Simple (was born in, worked as, faced many difficulties).", template: "He was born in 1989 in Dong Nai province. Before becoming famous, he worked as a garbage collector for seven years to earn a living, and he never gave up his passion for music." },
+                    { step: "Bước 3: Thời gian làm nghề đến nay (2 câu)", guide: "BẮT BUỘC dùng Present Perfect + for / since.", template: "He has worked in the music industry for more than ten years and has written many meaningful songs since 2014." },
+                    { step: "Bước 4: Lý do ngưỡng mộ (2 câu)", guide: "Nêu bài học truyền cảm hứng.", template: "I truly admire him because he is humble, hard-working, and often donates money to build schools for poor children." }
+                ],
+                sampleP2: "A person who is still alive and whom I deeply admire is Đen Vâu, one of the most popular musicians in Vietnam. I first knew about him through his inspiring songs on YouTube a few years ago. He was born in 1989 in Dong Nai province, and later his family moved to Quang Ninh. Before becoming a famous artist, he had a very simple life and worked as a beach cleaner for seven years. Despite facing many financial difficulties in the past, he continued writing music in his free time. He has worked professionally in the music industry for over ten years, and he has created dozens of hit songs since 2014. What makes me admire him most is not just his talent, but his kindness. Even though he is famous now, he still lives simply and uses his money to build schools for poor children in mountainous areas.",
+                sampleP2Vi: "Một người vẫn còn sống mà tôi vô cùng ngưỡng mộ là Đen Vâu, một trong những nghệ sĩ nổi tiếng nhất Việt Nam. Tôi biết đến anh lần đầu qua những bài hát truyền cảm hứng trên YouTube vài năm trước. Anh sinh năm 1989 tại tỉnh Đồng Nai, và sau đó gia đình chuyển ra Quảng Ninh. Trước khi trở thành nghệ sĩ nổi tiếng, anh có cuộc sống rất giản dị và từng làm công nhân dọn vệ sinh bãi biển suốt 7 năm. Dù gặp nhiều khó khăn tài chính trong quá khứ, anh vẫn tiếp tục viết nhạc lúc rảnh rỗi. Anh đã hoạt động âm nhạc chuyên nghiệp được hơn 10 năm và sáng tác hàng chục bản hit kể từ năm 2014. Điều khiến tôi ngưỡng mộ anh nhất không chỉ là tài năng mà còn là lòng nhân ái. Dù giờ đã nổi tiếng, anh vẫn sống giản dị và dùng tiền xây trường cho trẻ em nghèo vùng cao.",
+                part3: [
+                    {
+                        q: "Question 1: What is the difference between a normal fear and a clinical phobia?",
+                        a: "A normal fear is a natural reaction to real danger, like being afraid of a poisonous snake. In contrast, a phobia is an extreme, irrational fear of something that is usually harmless, and it affects a person's daily life."
+                    },
+                    {
+                        q: "Question 2: Do you think children of famous parents find it easier to succeed in life?",
+                        a: "They definitely have more advantages at the beginning, such as better education and useful connections. However, they also face huge pressure and still have to work hard to prove their own talent."
+                    }
+                ],
+                vocab: [
+                    { word: "be born (v)", meaning: "được sinh ra", ex: "He was born in 1989." },
+                    { word: "go to primary school", meaning: "học tiểu học", ex: "She went to primary school in Hanoi." },
+                    { word: "get married / get divorced", meaning: "kết hôn / ly hôn", ex: "His parents got married in 1995." },
+                    { word: "career (n)", meaning: "sự nghiệp", ex: "He has had a successful career." },
+                    { word: "admire (v)", meaning: "ngưỡng mộ", ex: "I really admire her determination." }
+                ],
+                starter: "A person I deeply admire is [Name], who is a [job]. I know him/her through [how you know].\nHe/She was born in [year] in [place]. In the past, he/she [worked hard / studied at...].\nHe/She has worked in this career for [number] years / since [year].\nI admire him/her because [reason]."
+            },
+            {
+                id: 10,
+                shortTitle: "Unit 10",
+                title: "Unit 10: Structural Innovations — Phát minh & Thiết bị Hữu ích Hàng ngày",
+                cueTopic: "Describe a useful machine or invention that you use every day.",
+                bullets: [
+                    "What the invention is (Phát minh/thiết bị đó là gì)",
+                    "Who invented it and when it was invented (Ai đã phát minh ra nó và vào khi nào)",
+                    "What you use it for (Bạn dùng nó để làm gì)",
+                    "And explain why you think this invention is very important to your life (Giải thích tại sao phát minh này rất quan trọng với cuộc sống của bạn)"
+                ],
+                grammar: [
+                    "<strong>Thể bị động Quá khứ đơn (Past Passive Voice):</strong> Dùng để nói về lịch sử phát minh: <code>The first modern smartphone was invented by IBM in 1992 (and popularized by Apple in 2007).</code>",
+                    "<strong>Cụm động từ tách rời (Separable Phrasal Verbs):</strong> Khi tân ngữ là đại từ (<em>it, them</em>), BẮT BUỘC đặt ở giữa: <code>turn it off</code>, <code>pick it up</code>, <code>plug it in</code> (Không nói <em>turn off it</em>)."
+                ],
+                steps: [
+                    { step: "Bước 1: Tên thiết bị (1-2 câu)", guide: "Chọn thiết bị gần gũi nhất: smartphone hoặc laptop.", template: "A useful invention that I cannot live without and use every single day is my smartphone." },
+                    { step: "Bước 2: Lịch sử phát minh (2 câu)", guide: "BẮT BUỘC dùng Bị động quá khứ đơn (was invented by... in...).", template: "The first mobile phone was invented by Martin Cooper in 1973, and the first modern touchscreen smartphone was introduced by Apple in 2007." },
+                    { step: "Bước 3: Công dụng hàng ngày (2-3 câu)", guide: "Dùng 'use it for + V-ing' và chèn phrasal verb 'pick it up / turn it off'.", template: "I use it for studying English, searching for information, and keeping in touch with my parents in Nam Định. Every morning, I pick it up to check my class schedule, and I only turn it off when I go to sleep." },
+                    { step: "Bước 4: Tại sao cực kỳ quan trọng (2 câu)", guide: "Giải thích lợi ích giúp tiết kiệm thời gian và học tập hiệu quả.", template: "This invention is extremely important to my life because it combines a dictionary, a camera, and a computer in one small device." }
+                ],
+                sampleP2: "A useful invention that I use every single day is my smartphone. As far as I know, the first handheld mobile phone was invented by Martin Cooper in 1973, and later the modern touchscreen smartphone was designed and popularized in 2007. Today, this device has become an essential part of my student life. I use it for many purposes, such as looking up new English vocabulary, reading online textbooks, and calling my family in Nam Định. Whenever I wake up in the morning, the first thing I do is pick it up to check my messages and university timetable. However, when I need to concentrate on studying, I usually turn it off or put it on silent mode. I think this invention is incredibly important to my life because it helps me learn faster and stay connected with everyone anytime, anywhere.",
+                sampleP2Vi: "Một phát minh hữu ích mà tôi sử dụng mỗi ngày là chiếc điện thoại thông minh. Theo tôi được biết, chiếc điện thoại di động cầm tay đầu tiên được phát minh bởi Martin Cooper vào năm 1973, và sau đó điện thoại thông minh màn hình cảm ứng hiện đại được thiết kế và phổ biến vào năm 2007. Ngày nay, thiết bị này đã trở thành phần thiết yếu trong cuộc sống sinh viên của tôi. Tôi dùng nó cho nhiều mục đích như tra từ vựng tiếng Anh mới, đọc giáo trình online và gọi điện cho gia đình ở Nam Định. Mỗi khi thức dậy vào buổi sáng, việc đầu tiên tôi làm là cầm nó lên để kiểm tra tin nhắn và lịch học. Tuy nhiên, khi cần tập trung học bài, tôi thường tắt nó đi hoặc để chế độ im lặng. Tôi nghĩ phát minh này cực kỳ quan trọng với cuộc sống của tôi vì nó giúp tôi học nhanh hơn và kết nối với mọi người mọi lúc, mọi nơi.",
+                part3: [
+                    {
+                        q: "Question 1: Do you think women's sports should get as much media coverage and funding as men's sports?",
+                        a: "Yes, I completely agree. Female athletes train just as hard as male athletes and bring great pride to their countries, so they deserve equal media attention and financial support."
+                    },
+                    {
+                        q: "Question 2: What are the advantages and disadvantages of being an 'early bird'?",
+                        a: "Being an early bird gives you quiet time in the morning to concentrate on work or exercise. However, the disadvantage is that you often feel sleepy early at night and might miss evening social events."
+                    }
+                ],
+                vocab: [
+                    { word: "invent / discover / design", meaning: "phát minh / khám phá / thiết kế", ex: "It was invented in the 20th century." },
+                    { word: "turn it off / pick it up", meaning: "tắt nó đi / nhặt (cầm) nó lên", ex: "I always turn it off before sleeping." },
+                    { word: "concentrate (v)", meaning: "tập trung", ex: "I need quiet space to concentrate." },
+                    { word: "dishwasher / microwave", meaning: "máy rửa bát / lò vi sóng", ex: "A microwave saves a lot of cooking time." }
+                ],
+                starter: "A useful invention that I use every day is [my smartphone / laptop].\nIt was invented by [Inventor] in [Year].\nI use it for [studying English / contacting my family]. Every day, I pick it up to [check messages], and I turn it off when [I sleep/study].\nI think this invention is very important to my life because [reason]."
+            },
+            {
+                id: 11,
+                shortTitle: "Unit 11",
+                title: "Unit 11: The Burden of Choice — Ký ức Trường học & Cơn ác mộng Lựa chọn",
+                cueTopic: "Describe your primary or secondary school days in the past.",
+                bullets: [
+                    "What school you went to and where it was (Bạn đã học trường nào và trường ở đâu)",
+                    "What subjects you liked and didn't like (Những môn học bạn thích và không thích)",
+                    "What habits you had when you were a student (Những thói quen bạn từng có khi còn là học sinh)",
+                    "And explain what you liked or disliked about your school life (Giải thích điều bạn thích hoặc không thích về đời sống học sinh)"
+                ],
+                grammar: [
+                    "<strong>Used to + V nguyên mẫu:</strong> Dùng diễn tả thói quen hoặc trạng thái trong quá khứ nay KHÔNG còn nữa: <code>I used to wear a school uniform, but now I don't.</code>",
+                    "<strong>Might / Might not + V:</strong> Dùng diễn tả sự phân vân, không chắc chắn: <code>Sometimes I might not remember all the formulas.</code>",
+                    "<strong>Cụm từ lựa chọn:</strong> <code>make a decision</code> (đưa ra quyết định), <code>choose + to V</code>."
+                ],
+                steps: [
+                    { step: "Bước 1: Tên trường & Địa điểm (2 câu)", guide: "Dùng Past Simple: went to + tên trường cấp 2/cấp 3 ở Nam Định.", template: "Today I want to talk about my secondary school days in Nam Định. I went to a local public school not far from my house." },
+                    { step: "Bước 2: Môn học thích & không thích (2 câu)", guide: "Dùng từ vựng môn học (maths, literature, science, PE, English).", template: "Back then, my favorite subjects were PE and History because they were interesting. However, I didn't like Maths very much because there were too many difficult numbers." },
+                    { step: "Bước 3: Thói quen cũ (2-3 câu)", guide: "BẮT BUỘC dùng cấu trúc 'used to + V' (2 lần để ăn điểm ngữ pháp).", template: "When I was a student there, I used to ride my bicycle to school with my friends every morning. We also used to wear a white uniform and play football during break time." },
+                    { step: "Bước 4: Điều thích / không thích ở đời học sinh (2 câu)", guide: "Tổng kết cảm xúc về quãng thời gian đó.", template: "What I liked most about my school life was the close friendship with my classmates, although I disliked having too much homework." }
+                ],
+                sampleP2: "I would like to share some memories about my secondary school days in Nam Định. I went to a peaceful local school located in the center of my town. During those years, I had to study many different subjects. My favorite subject was PE because I loved playing sports, and I also liked Literature. On the other hand, I didn't like Science very much because I found it quite hard to memorize all the formulas. When I was a student there, I used to ride my bike to school every morning with my best friend. We also used to wear a blue and white uniform and buy snacks outside the school gate after class. What I liked most about my school life was that we didn't have to worry about adult responsibilities. The only thing I disliked was having too many exams at the end of each semester.",
+                sampleP2Vi: "Tôi muốn chia sẻ vài kỷ niệm về những ngày học cấp hai ở Nam Định. Tôi học tại một ngôi trường địa phương yên bình nằm ở trung tâm thị trấn. Trong những năm đó, tôi phải học nhiều môn khác nhau. Môn yêu thích của tôi là Thể dục vì tôi thích chơi thể thao, và tôi cũng thích Ngữ văn. Ngược lại, tôi không thích Khoa học lắm vì thấy khá khó để nhớ hết các công thức. Khi còn là học sinh ở đó, tôi từng đạp xe đi học mỗi sáng cùng bạn thân. Chúng tôi cũng từng mặc đồng phục xanh trắng và mua đồ ăn vặt ngoài cổng trường sau giờ học. Điều tôi thích nhất ở đời sống học sinh là chúng tôi không phải lo lắng về trách nhiệm của người lớn. Điều duy nhất tôi không thích là có quá nhiều bài kiểm tra vào cuối mỗi học kỳ.",
+                part3: [
+                    {
+                        q: "Question 1: Does having more choices always make people happier?",
+                        a: "No, not always. While having some choices is good, having too many options can make people stressed and confused when trying to make a decision, because they are afraid of choosing the wrong thing."
+                    },
+                    {
+                        q: "Question 2: How do childhood school experiences shape our personality in the future?",
+                        a: "School is where we first learn how to communicate and work in teams. Good experiences with supportive teachers make us more confident, while strict rules teach us discipline."
+                    }
+                ],
+                vocab: [
+                    { word: "primary / secondary school", meaning: "trường tiểu học / trường trung học", ex: "I went to secondary school in Nam Định." },
+                    { word: "maths / science / literature / PE", meaning: "toán / khoa học / ngữ văn / thể dục", ex: "PE was my favorite subject." },
+                    { word: "uniform (n)", meaning: "đồng phục", ex: "We used to wear a uniform every day." },
+                    { word: "make a decision / choose", meaning: "đưa ra quyết định / lựa chọn", ex: "It is hard to make a decision quickly." },
+                    { word: "used to + V", meaning: "đã từng (thói quen quá khứ)", ex: "I used to play football after school." }
+                ],
+                starter: "I would like to talk about my [primary/secondary] school days in [Nam Định].\nBack then, my favorite subject was [PE/English], while I didn't like [Maths] because [reason].\nWhen I was a student, I used to [wear a uniform] and I used to [ride a bike to school].\nWhat I liked most about my school life was [friends], although I disliked [too much homework]."
+            },
+            {
+                id: 12,
+                shortTitle: "Unit 12",
+                title: "Unit 12: Words Spoken in Secret — Tin đồn & Câu chuyện Tin tức Kỳ lạ",
+                cueTopic: "Describe an interesting or unusual news story that you read or heard recently.",
+                bullets: [
+                    "What the story was about (Câu chuyện đó kể về điều gì)",
+                    "Where and when you read or heard it (Bạn đọc hoặc nghe câu chuyện đó ở đâu và khi nào)",
+                    "What had happened before the story ended (Điều gì đã xảy ra trước khi câu chuyện kết thúc)",
+                    "And explain why you found this story so interesting or unbelievable (Giải thích tại sao bạn thấy câu chuyện này thú vị hoặc khó tin)"
+                ],
+                grammar: [
+                    "<strong>Quá khứ hoàn thành (Past Perfect: had + V3/ed):</strong> Dùng diễn tả hành động xảy ra TRƯỚC một thời điểm/hành động khác trong quá khứ: <code>He realized his phone was missing after he had left the café.</code>",
+                    "<strong>Câu tường thuật (Reported Speech - lùi thì):</strong> <code>He said (that) he was very surprised.</code> / <code>She told me (that) she had forgotten her bag.</code>",
+                    "<strong>Phân biệt Say & Tell:</strong> <code>say + (that) + mệnh đề</code> (không có người nghe) ≠ <code>tell + người nghe + (that) + mệnh đề</code> (Ví dụ: <code>told me</code>)."
+                ],
+                steps: [
+                    { step: "Bước 1: Nơi đọc & Nội dung chính (2 câu)", guide: "Dùng Past Simple: read an unusual story on social media / Facebook last week.", template: "Last week, I read a very unusual and funny news story on Facebook about a forgetful husband on a road trip." },
+                    { step: "Bước 2: Diễn biến câu chuyện + Tường thuật (2-3 câu)", guide: "Dùng 'suddenly', 'realized', và Reported Speech ('He said he was...', 'She told the police...').", template: "While the man was driving on the highway, he suddenly realized that his wife was not in the back seat. When he called the police, he said that he was totally shocked." },
+                    { step: "Bước 3: Sự việc xảy ra trước đó (2 câu)", guide: "BẮT BUỘC dùng Quá khứ hoàn thành (had + V3/ed).", template: "In fact, he had driven more than 100 kilometers after he had accidentally left her at a gas station! Eventually, the police helped them meet again." },
+                    { step: "Bước 4: Tại sao thú vị / khó tin (2 câu)", guide: "Dùng 'unbelievable', 'funny'.", template: "I found this story completely unbelievable because I couldn't imagine how someone could drive so far without noticing their partner wasn't there." }
+                ],
+                sampleP2: "Last week, I read a very unusual and funny news story on social media about a forgetful husband during a holiday trip. According to the article, a couple stopped at a gas station so the wife could go to the restroom. However, the husband didn't notice she had gotten out of the car and drove off by himself. He only realized his wife wasn't in the car after he had driven nearly 100 kilometers on the highway! When he finally stopped and called the police for help, he said that he was completely shocked and couldn't believe his mistake. Fortunately, his wife had borrowed a phone at the gas station to contact the police, so they eventually met each other again safely. I found this story so interesting and unbelievable because it sounded like a movie scene, and it taught me to always double-check before driving away!",
+                sampleP2Vi: "Tuần trước, tôi đọc được một câu chuyện tin tức rất kỳ lạ và hài hước trên mạng xã hội về một người chồng đãng trí trong chuyến đi nghỉ. Theo bài báo, hai vợ chồng dừng ở trạm xăng để người vợ đi vệ sinh. Tuy nhiên, người chồng không để ý vợ đã xuống xe nên đã lái xe đi một mình. Anh ta chỉ nhận ra vợ không có trong xe sau khi đã lái gần 100 km trên cao tốc! Khi cuối cùng cũng dừng lại và gọi cảnh sát giúp đỡ, anh ta nói rằng mình hoàn toàn sốc và không thể tin nổi sai lầm của mình. May mắn thay, người vợ đã mượn điện thoại ở trạm xăng để liên lạc với cảnh sát, nên cuối cùng họ đã gặp lại nhau an toàn. Tôi thấy câu chuyện này thú vị và khó tin vì nó nghe như một cảnh phim vậy, và nó dạy tôi phải luôn kiểm tra kỹ trước khi lái xe đi!",
+                part3: [
+                    {
+                        q: "Question 1: Why do people enjoy gossiping about others, and what are its consequences?",
+                        a: "People often gossip because they feel bored or want to feel closer to their group by sharing secrets. However, gossiping can destroy trust, hurt people's feelings, and spread false information."
+                    },
+                    {
+                        q: "Question 2: How has social media changed the way news is spread compared to the past?",
+                        a: "In the past, people had to wait for newspapers or TV news, which took time. Today, social media spreads news within seconds, but it also creates more fake news and rumors."
+                    }
+                ],
+                vocab: [
+                    { word: "gossip (n/v)", meaning: "tin đồn / ngồi lê đôi mách", ex: "We shouldn't gossip about our classmates." },
+                    { word: "realize (v)", meaning: "nhận ra", ex: "He suddenly realized his mistake." },
+                    { word: "drive off (phr.v)", meaning: "lái xe đi mất", ex: "The driver drove off without waiting." },
+                    { word: "suddenly / eventually (adv)", meaning: "đột nhiên / cuối cùng thì", ex: "Eventually, they solved the problem." },
+                    { word: "say / tell", meaning: "nói (không tân ngữ người) / kể (có tân ngữ người)", ex: "She told me that the story was true." }
+                ],
+                starter: "Recently, I read an unusual story on [Facebook/the news] about [topic].\nThe story happened when [who] was [doing something]. Suddenly, he/she realized that [what happened].\nBefore the story ended, he/she had [V3/ed - e.g., left the bag / driven 100 km]. He/She said that [Reported Speech].\nI found this story so interesting and unbelievable because [reason]."
+            }
+        ];
+
+        // ==================== STATE MANAGEMENT ====================
+        let currentUnitId = 1;
+        let currentUnitTab = 'blueprint';
+        let lastFeedbackReportText = "";
+        let lastGradedScore10 = null;
+        let lastGradedIelts = null;
+        const SAVED_ESSAYS_KEY = "thanh_a2_saved_essays_v1";
+
+        // ==================== INITIALIZATION ====================
+        window.onload = function() {
+            renderPart1Cards();
+            renderUnitSelector();
+            loadUnit(1);
+            renderSavedEssays();
+        };
+
+        function showToast(msg) {
+            const toast = document.getElementById('y2k-toast');
+            document.getElementById('y2k-toast-msg').textContent = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3000);
+        }
+
+        // ==================== NAVIGATION ====================
+        function switchMainMode(mode) {
+            document.getElementById('section-part1').classList.add('hidden');
+            document.getElementById('section-units').classList.add('hidden');
+            document.getElementById('section-grammar-cheat').classList.add('hidden');
+
+            document.getElementById('btn-mode-part1').classList.remove('y2k-pill-active');
+            document.getElementById('btn-mode-units').classList.remove('y2k-pill-active');
+            document.getElementById('btn-mode-grammar').classList.remove('y2k-pill-active');
+
+            if (mode === 'part1') {
+                document.getElementById('section-part1').classList.remove('hidden');
+                document.getElementById('btn-mode-part1').classList.add('y2k-pill-active');
+            } else if (mode === 'units') {
+                document.getElementById('section-units').classList.remove('hidden');
+                document.getElementById('btn-mode-units').classList.add('y2k-pill-active');
+            } else {
+                document.getElementById('section-grammar-cheat').classList.remove('hidden');
+                document.getElementById('btn-mode-grammar').classList.add('y2k-pill-active');
+            }
+        }
+
+        function switchUnitTab(tab) {
+            currentUnitTab = tab;
+            ['blueprint', 'samples', 'vocab'].forEach(t => {
+                document.getElementById(`ucontent-${t}`).classList.add('hidden');
+                document.getElementById(`utab-${t}`).classList.remove('bg-[#CCFF00]');
+                document.getElementById(`utab-${t}`).classList.add('bg-white');
+            });
+            document.getElementById(`ucontent-${tab}`).classList.remove('hidden');
+            document.getElementById(`utab-${tab}`).classList.remove('bg-white');
+            document.getElementById(`utab-${tab}`).classList.add('bg-[#CCFF00]');
+        }
+
+        // ==================== RENDER PART 1 ====================
+        function renderPart1Cards() {
+            const container = document.getElementById('part1-cards');
+            container.innerHTML = part1Data.map((item, idx) => `
+                <div class="border-2 border-[#140F2D] rounded-2xl p-4 bg-white shadow-[3px_3px_0_#140F2D] flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-start justify-between gap-2">
+                            <h4 class="font-bold text-sm sm:text-base text-[#FF2A85]">${item.q}</h4>
+                            <button onclick="speakText(\`${item.ans.replace(/"/g, '&quot;')}\`)" class="shrink-0 bg-[#00F0FF] border border-[#140F2D] px-2 py-1 rounded-lg text-xs font-bold hover:scale-105 transition" title="Nghe đọc mẫu">
+                                🔊
+                            </button>
+                        </div>
+                        <p class="text-xs text-slate-500 italic mb-2">${item.vi}</p>
+                        <div class="bg-[#F8FAFF] border border-[#140F2D] rounded-xl p-2.5 text-sm font-semibold text-[#140F2D]">
+                            "${item.ans}"
+                        </div>
+                    </div>
+                    <div class="mt-2.5 text-xs text-purple-800 bg-purple-50 px-2.5 py-1.5 rounded-lg border border-purple-200">
+                        <strong>📌 Mẹo ngữ pháp:</strong> ${item.tip}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function fillPart1Sample() {
+            const sample = "Hello! My full name is Nguyễn Văn Thành, and you can call me Thành, spelled T-H-A-N-H. I was born in Nam Định on the eighth of July, two thousand and eight. Currently, I live in a dormitory in Hanoi, right next to Hanoi University of Culture. My mobile phone number is 0946637620, and my email address is thanhvc.huc at gmail dot com. Because my dorm is less than two hundred meters away, I walk to school every day and it takes me only one minute.";
+            document.getElementById('part1-textarea').value = sample;
+            showToast("Đã nạp đoạn văn mẫu chuẩn của Thành!");
+        }
+
+        // ==================== RENDER 12 UNITS ====================
+        function renderUnitSelector() {
+            const grid = document.getElementById('unit-selector-grid');
+            grid.innerHTML = unitsData.map(u => `
+                <button onclick="loadUnit(${u.id})" id="unit-btn-${u.id}" class="y2k-btn py-2 px-1 rounded-xl font-display font-bold text-xs sm:text-sm text-center bg-white hover:bg-[#00F0FF]">
+                    UNIT ${u.id}
+                </button>
+            `).join('');
+        }
+
+        function loadUnit(id) {
+            currentUnitId = id;
+            const unit = unitsData.find(u => u.id === id);
+            if (!unit) return;
+
+            // Update active button style
+            unitsData.forEach(u => {
+                const btn = document.getElementById(`unit-btn-${u.id}`);
+                if (u.id === id) {
+                    btn.classList.add('y2k-pill-active');
+                } else {
+                    btn.classList.remove('y2k-pill-active');
+                }
+            });
+
+            document.getElementById('unit-progress-badge').textContent = `Đang chọn: UNIT ${id} / 12`;
+            document.getElementById('unit-header-title').textContent = unit.title.toUpperCase();
+
+            // Tab 1: Blueprint
+            document.getElementById('cue-card-topic').textContent = unit.cueTopic;
+            document.getElementById('cue-card-bullets').innerHTML = unit.bullets.map(b => `<li>${b}</li>`).join('');
+            document.getElementById('unit-grammar-box').innerHTML = unit.grammar.map(g => `<div class="bg-white p-2.5 rounded-xl border border-purple-300">✦ ${g}</div>`).join('');
+            document.getElementById('unit-steps-box').innerHTML = unit.steps.map(s => `
+                <div class="border-2 border-[#140F2D] rounded-xl p-3 bg-white shadow-[3px_3px_0_#00F0FF]">
+                    <div class="font-display font-bold text-sm text-[#FF2A85]">${s.step}</div>
+                    <p class="text-xs text-slate-600 mt-0.5">${s.guide}</p>
+                    <div class="mt-2 bg-[#F4F6FF] p-2 rounded-lg font-mono text-xs text-[#140F2D] border border-slate-300">
+                        Khung câu: "${s.template}"
+                    </div>
+                </div>
+            `).join('');
+
+            // Tab 2: Samples
+            document.getElementById('unit-sample-p2').textContent = unit.sampleP2;
+            document.getElementById('unit-sample-p2-vi').innerHTML = `<strong>Dịch nghĩa tham khảo:</strong> ${unit.sampleP2Vi}`;
+            document.getElementById('unit-part3-box').innerHTML = unit.part3.map(p => `
+                <div class="bg-white border-2 border-[#140F2D] rounded-xl p-3.5">
+                    <div class="font-bold text-sm text-[#140F2D]">${p.q}</div>
+                    <div class="mt-2 text-sm text-slate-800 bg-[#FFF5F9] p-2.5 rounded-lg border border-pink-200">
+                        <strong>Gợi ý trả lời:</strong> "${p.a}"
+                    </div>
+                    <button onclick="speakText(\`${p.a.replace(/"/g, '&quot;')}\`)" class="mt-2 text-xs font-bold bg-[#00F0FF] border border-[#140F2D] px-2.5 py-1 rounded-lg">
+                        🔊 Nghe câu trả lời này
+                    </button>
+                </div>
+            `).join('');
+
+            // Tab 3: Vocab
+            document.getElementById('unit-vocab-grid').innerHTML = unit.vocab.map(v => `
+                <div class="border-2 border-[#140F2D] rounded-xl p-3 bg-white shadow-[2px_2px_0_#140F2D]">
+                    <div class="flex items-center justify-between">
+                        <span class="font-bold text-sm text-[#9D4EDD]">${v.word}</span>
+                        <button onclick="speakText('${v.word.split('(')[0].trim()}')" class="text-xs bg-slate-100 px-2 py-0.5 rounded border border-slate-300">🔊</button>
+                    </div>
+                    <div class="text-xs font-semibold text-slate-700 mt-0.5">${v.meaning}</div>
+                    <div class="text-xs text-slate-500 italic mt-1.5 bg-slate-50 p-1.5 rounded">Ex: ${v.ex}</div>
+                </div>
+            `).join('');
+
+            // Reset right editor feedback when switching unit
+            document.getElementById('unit-writing-feedback').classList.add('hidden');
+            updateWritingPromptHint();
+        }
+
+        function updateWritingPromptHint() {
+            const unit = unitsData.find(u => u.id === currentUnitId);
+            const target = document.getElementById('writing-target-select').value;
+            const hintBox = document.getElementById('writing-prompt-hint');
+
+            if (target === 'part2') {
+                hintBox.innerHTML = `<strong>Đề bài Part 2 (Unit ${unit.id}):</strong> ${unit.cueTopic}<br><span class="text-[#FF2A85] font-semibold">Yêu cầu:</span> Viết đủ 4 ý gợi ý, chú ý chia đúng thì của Unit ${unit.id}.`;
+            } else if (target === 'part3_q1') {
+                hintBox.innerHTML = `<strong>Đề bài Part 3 - Q1 (Unit ${unit.id}):</strong> ${unit.part3[0].q}<br><span class="text-[#FF2A85] font-semibold">Công thức 3 câu:</span> Quan điểm (I think...) → Lý do (Because...) → Ví dụ (For example...).`;
+            } else {
+                hintBox.innerHTML = `<strong>Đề bài Part 3 - Q2 (Unit ${unit.id}):</strong> ${unit.part3[1].q}<br><span class="text-[#FF2A85] font-semibold">Công thức 3 câu:</span> Quan điểm (In my opinion...) → Lý do (Because...) → Mở rộng (However / Besides...).`;
+            }
+        }
+
+        function insertStarterTemplate() {
+            const unit = unitsData.find(u => u.id === currentUnitId);
+            const target = document.getElementById('writing-target-select').value;
+            const editor = document.getElementById('unit-writing-input');
+
+            if (target === 'part2') {
+                editor.value = unit.starter;
+            } else {
+                editor.value = "In my opinion, [nêu quan điểm của bạn]. This is because [nêu lý do thứ nhất]. For example, [đưa ra 1 ví dụ thực tế]. Therefore, I think [kết luận ngắn].";
+            }
+            updateWordCount();
+            showToast("Đã chèn khung câu gợi ý! Hãy thay chữ trong ngoặc [ ] bằng ý của bạn.");
+        }
+
+        function copySampleToEditor() {
+            const unit = unitsData.find(u => u.id === currentUnitId);
+            document.getElementById('writing-target-select').value = 'part2';
+            updateWritingPromptHint();
+            document.getElementById('unit-writing-input').value = unit.sampleP2;
+            updateWordCount();
+            showToast("Đã đưa bài mẫu sang khung viết! Bạn có thể sửa thành ý của riêng mình.");
+        }
+
+        function clearEditor() {
+            document.getElementById('unit-writing-input').value = '';
+            document.getElementById('unit-writing-feedback').classList.add('hidden');
+            updateWordCount();
+        }
+
+        function updateWordCount() {
+            const text = document.getElementById('unit-writing-input').value.trim();
+            const words = text ? text.split(/\s+/).length : 0;
+            document.getElementById('word-counter').textContent = `Số từ: ${words} từ`;
+        }
+
+        // ==================== DETAILED GRAMMAR & RUBRIC CHECKER ENGINE ====================
+        // Ngân hàng từ khóa kiểm tra đủ 4 ý Cue Card cho từng Unit (1-12)
+        const unitContentCheckers = {
+            1: [
+                { label: "Ý 1: Người đó là ai & quen thế nào", regex: /\b(friend|mother|father|sister|brother|teacher|roommate|classmate|cousin|met|know|known)\b/i },
+                { label: "Ý 2: Ngoại hình (looks like)", regex: /\b(tall|short|slim|thin|overweight|fat|hair|eyes|smile|handsome|beautiful|pretty|look|looks)\b/i },
+                { label: "Ý 3: Trang phục (clothes)", regex: /\b(wear|wears|wearing|clothes|jeans|shirt|t-shirt|cardigan|dress|skirt|trainers|shoes|jacket)\b/i },
+                { label: "Ý 4: Tính cách & lý do thích", regex: /\b(personality|friendly|kind|hard-working|generous|talkative|funny|helpful|nice|like|love)\b/i }
+            ],
+            2: [
+                { label: "Ý 1: Địa điểm & thời gian đi", regex: /\b(last|ago|in\s+20\d\d|summer|holiday|trip|went\s+to|visited|traveled)\b/i },
+                { label: "Ý 2: Đi cùng với ai", regex: /\b(with\s+my|family|friends|parents|classmates|alone|together)\b/i },
+                { label: "Ý 3: Hoạt động & thời tiết", regex: /\b(weather|sunny|rainy|windy|foggy|cold|hot|warm|hotel|apartment|homestay|sightseeing|souvenirs|ate|swam|walked|photos)\b/i },
+                { label: "Ý 4: Lý do đáng nhớ", regex: /\b(memorable|unforgettable|remember|special|happy|relaxed|fun|great\s+time)\b/i }
+            ],
+            3: [
+                { label: "Ý 1: Ngày nào & kế hoạch gì", regex: /\b(tomorrow|next|monday|tuesday|wednesday|thursday|friday|saturday|sunday|weekend|plan|planned|going\s+to|conference|presentation|exam)\b/i },
+                { label: "Ý 2: Gặp hoặc đi cùng ai", regex: /\b(meet|meeting|with\s+my|teacher|friend|friends|team|group|classmates|david|mark)\b/i },
+                { label: "Ý 3: Sự sắp xếp / chuẩn bị", regex: /\b(arrange|prepare|check|calendar|print|book|buy|alarm|ready|notes|arrive)\b/i },
+                { label: "Ý 4: Cảm xúc về ngày bận rộn", regex: /\b(feel|feeling|nervous|excited|worried|confident|tired|stressed|busy|happy)\b/i }
+            ],
+            4: [
+                { label: "Ý 1: Việc nhà / mua sắm thường làm", regex: /\b(housework|chores|shopping|ironing|bed|tidy|clean|wash|cook|supermarket|clothes|buy)\b/i },
+                { label: "Ý 2: Người thường giúp đỡ", regex: /\b(help|helps|mother|mom|father|dad|sister|brother|roommate|family|myself|alone)\b/i },
+                { label: "Ý 3: Việc đã làm xong hôm nay (Present Perfect)", regex: /\b(already|just|yet|have\s+[a-z]+|has\s+[a-z]+|today|so\s+far)\b/i },
+                { label: "Ý 4: Có thích làm không & lý do", regex: /\b(enjoy|like|love|hate|dislike|boring|tiring|comfortable|clean|neat)\b/i }
+            ],
+            5: [
+                { label: "Ý 1: Vị trí & quy mô thành phố", regex: /\b(located|north|south|central|vietnam|province|city|town|big|large|small|coastal)\b/i },
+                { label: "Ý 2: Nổi tiếng về gì", regex: /\b(famous\s+for|known\s+for|bridge|beach|beaches|cathedral|castle|food|seafood|mountain|view)\b/i },
+                { label: "Ý 3: So sánh giao thông/cuộc sống với quê", regex: /\b(hometown|compared|than|transport|traffic|crowded|polluted|noisy|noisier|busier|exciting|too\s+many|too\s+much)\b/i },
+                { label: "Ý 4: Tại sao là nơi tốt nhất để thăm", regex: /\b(best\s+place|visit|tourist|tourists|wonderful|amazing|recommend)\b/i }
+            ],
+            6: [
+                { label: "Ý 1: Nội dung giấc mơ hoặc lời hứa", regex: /\b(dream|dreamed|dreamt|promise|promised|hope|goal|exam|pass|graduate|job)\b/i },
+                { label: "Ý 2: Thời điểm mơ / đưa ra lời hứa", regex: /\b(last|ago|night|month|year|when\s+i|yesterday|morning)\b/i },
+                { label: "Ý 3: Cảm xúc sau đó", regex: /\b(felt|feel|worried|scared|happy|disappointed|confident|optimist|pessimist|nervous|relieved)\b/i },
+                { label: "Ý 4: Tại sao quan trọng với bạn", regex: /\b(important|future|parents|proud|career|life|success|succeed)\b/i }
+            ],
+            7: [
+                { label: "Ý 1: Tên công việc / trường / khóa học", regex: /\b(job|school|university|college|course|class|english|company|started)\b/i },
+                { label: "Ý 2: Việc phải làm ngày đầu tiên", regex: /\b(first\s+day|had\s+to|wake\s+up|wear|register|introduce|impression|tried\s+to)\b/i },
+                { label: "Ý 3: Quy tắc phải tuân theo", regex: /\b(rule|rules|follow|must|mustn't|had\s+to|on\s+time|phone|uniform|allowed)\b/i },
+                { label: "Ý 4: Cảm xúc & cách vượt qua", regex: /\b(felt|feel|survived|nervous|shy|confident|ask\s+for\s+help|enjoyed|friends)\b/i }
+            ],
+            8: [
+                { label: "Ý 1: Người cho hoặc nhận lời khuyên", regex: /\b(advice|advise|advised|friend|roommate|brother|sister|parents|teacher|gave|received)\b/i },
+                { label: "Ý 2: Vấn đề gặp phải", regex: /\b(problem|trouble|difficulty|money|borrow|exam|failed|stress|sick|habit)\b/i },
+                { label: "Ý 3: Lời khuyên được đưa ra", regex: /\b(should|shouldn't|if\s+|told|said|truth|save|study|stop)\b/i },
+                { label: "Ý 4: Có làm theo không & kết quả", regex: /\b(followed|listened|result|after|now|better|stopped|passed|solved|happened)\b/i }
+            ],
+            9: [
+                { label: "Ý 1: Người ngưỡng mộ là ai & biết qua đâu", regex: /\b(admire|idol|singer|rapper|actor|player|teacher|father|mother|know|knew|youtube|tv)\b/i },
+                { label: "Ý 2: Nơi sinh, năm sinh & quá khứ", regex: /\b(born|19\d\d|20\d\d|worked|studied|past|before|difficulties|poor)\b/i },
+                { label: "Ý 3: Thời gian làm nghề đến nay (for/since)", regex: /\b(for\s+\d+|for\s+many|for\s+over|since\s+20\d\d|since\s+19\d\d|career|years)\b/i },
+                { label: "Ý 4: Lý do ngưỡng mộ cuộc đời họ", regex: /\b(because|humble|kind|hard-working|talent|inspire|inspiring|help|charity)\b/i }
+            ],
+            10: [
+                { label: "Ý 1: Tên máy móc / phát minh", regex: /\b(smartphone|phone|laptop|computer|microwave|dishwasher|machine|invention|device)\b/i },
+                { label: "Ý 2: Ai phát minh & khi nào (Bị động)", regex: /\b(invented|designed|created|discovered|19\d\d|20\d\d|by\s+[A-Z])\b/i },
+                { label: "Ý 3: Dùng để làm gì hàng ngày", regex: /\b(use\s+it|used\s+for|study|studying|call|search|information|messages|every\s+day|pick|turn)\b/i },
+                { label: "Ý 4: Tại sao cực kỳ quan trọng", regex: /\b(important|essential|useful|convenient|save\s+time|life|without)\b/i }
+            ],
+            11: [
+                { label: "Ý 1: Tên trường & địa điểm", regex: /\b(primary\s+school|secondary\s+school|high\s+school|went\s+to|located|in\s+[A-Z])\b/i },
+                { label: "Ý 2: Môn học thích & không thích", regex: /\b(subject|subjects|maths|math|english|literature|pe|science|history|liked|favorite|didn't\s+like|hated)\b/i },
+                { label: "Ý 3: Thói quen khi còn là học sinh (used to)", regex: /\b(used\s+to|habit|uniform|bike|bicycle|break\s+time|friends)\b/i },
+                { label: "Ý 4: Điều thích / không thích về đời học sinh", regex: /\b(school\s+life|liked\s+most|disliked|homework|exams|memories|friendship)\b/i }
+            ],
+            12: [
+                { label: "Ý 1: Nội dung câu chuyện tin tức", regex: /\b(story|news|article|about|husband|wife|man|woman|car|thief|police)\b/i },
+                { label: "Ý 2: Đọc / nghe ở đâu và khi nào", regex: /\b(read|heard|facebook|internet|social\s+media|newspaper|tv|last|yesterday|recently)\b/i },
+                { label: "Ý 3: Sự việc xảy ra trước đó (Past Perfect)", regex: /\b(had\s+[a-z]+|before|after|realized|suddenly|eventually)\b/i },
+                { label: "Ý 4: Tại sao thấy thú vị / khó tin", regex: /\b(interesting|unbelievable|funny|surprising|shocked|strange|unusual)\b/i }
+            ]
+        };
+
+        function evaluateUnitWriting() {
+            const target = document.getElementById('writing-target-select').value;
+            const contextMode = target === 'part2' ? `unit_${currentUnitId}` : 'part3';
+            gradeCustomText('unit-writing-input', 'unit-writing-feedback', contextMode);
+        }
+
+        function gradeCustomText(textareaId, feedbackId, mode) {
+            const rawText = document.getElementById(textareaId).value.trim();
+            const feedbackEl = document.getElementById(feedbackId);
+
+            if (!rawText) {
+                showToast("Bạn chưa viết gì vào khung cả! Hãy viết ít nhất 1-2 câu nhé.");
+                return;
+            }
+
+            // Bắt lỗi viết bừa / ký tự rác / chưa thay ngoặc vuông [ ]
+            if (/\[.*?\]/.test(rawText)) {
+                showToast("Bạn vẫn còn giữ phần gợi ý trong ngoặc vuông [ ... ]! Hãy xóa ngoặc và tự viết ý của bạn vào nhé.");
+                return;
+            }
+
+            const words = rawText.split(/\s+/).filter(Boolean);
+            const wordCount = words.length;
+            const sentences = rawText.split(/(?<=[.!?])\s+/).filter(s => s.trim().length > 0);
+            const uniqueWords = new Set(words.map(w => w.toLowerCase().replace(/[^a-z']/g, '')).filter(Boolean));
+            const lexicalDiversity = wordCount > 0 ? (uniqueWords.size / wordCount) : 0;
+
+            // 4 Cột điểm thành phần (Tổng = 10.0 điểm)
+            let taskScore = 3.0;      // Đủ 4 ý đề bài (Tối đa 3.0)
+            let grammarScore = 3.5;   // Ngữ pháp & Chia thì (Tối đa 3.5)
+            let vocabScore = 2.0;     // Từ vựng chủ đề & Không lặp từ (Tối đa 2.0)
+            let coherenceScore = 1.5; // Độ dài & Từ nối mạch lạc (Tối đa 1.5)
+
+            let errors = [];
+            let goodPoints = [];
+            let checklistHtml = "";
+
+            // 0. Kiểm tra spam / lặp từ vô nghĩa (chống viết linh tinh)
+            if (wordCount >= 10 && lexicalDiversity < 0.38) {
+                errors.push({
+                    type: "Cảnh báo lặp từ quá nhiều / viết đối phó",
+                    wrong: `Chỉ có ${uniqueWords.size} từ khác nhau trên tổng số ${wordCount} từ`,
+                    fix: "Dùng từ đồng nghĩa, đại từ (he, she, it, they) và đa dạng động từ/tính từ hơn.",
+                    explain: "Bài viết lặp lại một số từ quá nhiều lần, giám khảo sẽ trừ nặng điểm từ vựng."
+                });
+                vocabScore -= 1.2;
+                taskScore -= 1.0;
+            }
+
+            // 1. Kiểm tra định dạng từng câu (viết hoa, dấu câu, câu cụt)
+            sentences.forEach((sent, idx) => {
+                const sTrim = sent.trim();
+                const sWords = sTrim.split(/\s+/);
+                if (/^[a-z]/.test(sTrim)) {
+                    errors.push({
+                        type: "Lỗi viết hoa đầu câu",
+                        wrong: sTrim.slice(0, 35) + (sTrim.length > 35 ? "..." : ""),
+                        fix: sTrim.charAt(0).toUpperCase() + sTrim.slice(1),
+                        explain: `Câu số ${idx + 1} bắt buộc phải viết hoa chữ cái đầu tiên.`
+                    });
+                    grammarScore -= 0.25;
+                }
+                if (!/[.!?]$/.test(sTrim)) {
+                    errors.push({
+                        type: "Thiếu dấu kết thúc câu",
+                        wrong: sTrim,
+                        fix: sTrim + ".",
+                        explain: `Câu số ${idx + 1} chưa có dấu chấm (.) kết thúc câu.`
+                    });
+                    grammarScore -= 0.25;
+                }
+                if (sWords.length < 3) {
+                    errors.push({
+                        type: "Câu quá cụt / thiếu thành phần Chủ - Vị",
+                        wrong: sTrim,
+                        fix: "Viết trọn câu có Chủ ngữ + Động từ + Tân ngữ (Ví dụ: 'He is very friendly.')",
+                        explain: `Câu số ${idx + 1} chỉ có ${sWords.length} từ, không được tính là một câu hoàn chỉnh trong bài thi.`
+                    });
+                    grammarScore -= 0.4;
+                }
+            });
+
+            // 2. Bộ luật soi lỗi ngữ pháp sâu (18 lỗi kinh điển của người Việt học A2)
+            const grammarRules = [
+                {
+                    regex: /\bi\b/g,
+                    type: "Lỗi đại từ 'I' không viết hoa",
+                    fixFn: () => "I",
+                    explain: "Đại từ 'I' (tôi) BẮT BUỘC viết hoa ở mọi vị trí trong câu."
+                },
+                {
+                    regex: /\bby foot\b/gi,
+                    type: "Sai giới từ chỉ cách đi bộ",
+                    fixFn: () => "on foot / walk",
+                    explain: "Đi bộ phải dùng 'on foot' hoặc động từ 'walk', tuyệt đối không viết 'by foot'."
+                },
+                {
+                    regex: /\b(am|is|are|was|were)\s+(go|went|walk|walked|like|liked|love|want|wanted|need|needed|have|had|eat|ate|play|played|study|studied|live|lived|wear|wore|come|came|do|did)\b/gi,
+                    type: "Thừa động từ 'To Be' trước động từ thường",
+                    fixFn: (m) => m.split(/\s+/)[1],
+                    explain: "Không đặt 'am/is/are/was/were' ngay trước động từ thường ở thì đơn. Chỉ dùng 'to be + V-ing' (tiếp diễn) hoặc 'to be + V3' (bị động)."
+                },
+                {
+                    regex: /\b(he|she|it|my friend|my mother|my father|my sister|my brother)\s+(have|go|do|wear|like|love|want|need|live|work|play|study|help|take)\b/gi,
+                    type: "Quên chia động từ ngôi thứ 3 số ít (He/She/It)",
+                    fixFn: (m) => {
+                        const parts = m.split(/\s+/);
+                        const subj = parts.slice(0, -1).join(" ");
+                        const v = parts[parts.length - 1].toLowerCase();
+                        const map = { have: 'has', go: 'goes', do: 'does', study: 'studies' };
+                        return subj + " " + (map[v] || v + "s");
+                    },
+                    explain: "Ở Hiện tại đơn, chủ ngữ ngôi thứ 3 số ít (He/She/It/My friend...) phải chia động từ thêm -s/-es (hoặc đổi 'have' -> 'has')."
+                },
+                {
+                    regex: /\b(they|we|you|i)\s+(is|was|has)\b/gi,
+                    type: "Chia sai trợ động từ với chủ ngữ số nhiều / ngôi I",
+                    fixFn: (m) => {
+                        const parts = m.split(/\s+/);
+                        const v = parts[1].toLowerCase();
+                        const map = { is: parts[0].toLowerCase() === 'i' ? 'am' : 'are', was: 'were', has: 'have' };
+                        return parts[0] + " " + map[v];
+                    },
+                    explain: "'I' đi với 'am/was/have'; 'We/You/They' đi với 'are/were/have'."
+                },
+                {
+                    regex: /\b(he|she|it)\s+(are|were|have)\b/gi,
+                    type: "Chia sai trợ động từ với ngôi He/She/It",
+                    fixFn: (m) => {
+                        const parts = m.split(/\s+/);
+                        const v = parts[1].toLowerCase();
+                        const map = { are: 'is', were: 'was', have: 'has' };
+                        return parts[0] + " " + map[v];
+                    },
+                    explain: "Chủ ngữ số ít 'He / She / It' phải đi với 'is / was / has'."
+                },
+                {
+                    regex: /\b(should|shouldn't|must|mustn't|can|cannot|can't|will|won't|might|could|would)\s+to\s+[a-z]+\b/gi,
+                    type: "Thừa 'to' sau động từ khuyết thiếu (Modal Verbs)",
+                    fixFn: (m) => m.replace(/\s+to\s+/i, " "),
+                    explain: "Sau 'should, must, can, will, might, could' luôn là V nguyên mẫu KHÔNG 'to'."
+                },
+                {
+                    regex: /\b(enjoy|mind|finish|hate|avoid|suggest)\s+to\s+[a-z]+\b/gi,
+                    type: "Sai dạng động từ (phải dùng Gerund V-ing)",
+                    fixFn: (m) => {
+                        const parts = m.split(/\s+/);
+                        return parts[0] + " " + parts[2] + "ing";
+                    },
+                    explain: "Sau 'enjoy, mind, finish, hate, avoid' bắt buộc dùng V-ing (Ví dụ: 'enjoy meeting')."
+                },
+                {
+                    regex: /\b(want|need|plan|decide|try|hope|promise|would like)\s+[a-z]+ing\b/gi,
+                    type: "Sai dạng động từ (phải dùng 'to + V')",
+                    fixFn: (m) => {
+                        const parts = m.split(/\s+/);
+                        const base = parts[parts.length - 1].replace(/ing$/, '');
+                        return parts.slice(0, -1).join(" ") + " to " + base;
+                    },
+                    explain: "Sau 'want, need, plan, decide, try, hope, would like' phải dùng 'to + V nguyên mẫu'."
+                },
+                {
+                    regex: /\b(turn off|pick up|turn on|put on)\s+(it|them)\b/gi,
+                    type: "Sai vị trí đại từ trong Cụm động từ tách rời (Unit 10)",
+                    fixFn: (m) => {
+                        const parts = m.split(/\s+/);
+                        return `${parts[0]} ${parts[2]} ${parts[1]}`;
+                    },
+                    explain: "Với đại từ 'it / them', phải đặt ở giữa: 'turn it off', 'pick it up'."
+                },
+                {
+                    regex: /\bif\s+[a-z]+\s+will\b/gi,
+                    type: "Dùng 'will' sai trong mệnh đề IF (Unit 8)",
+                    fixFn: (m) => m.replace(/\s+will/i, ""),
+                    explain: "Mệnh đề 'If' chia Hiện tại đơn (không dùng 'will'), vế kết quả mới dùng 'will + V'."
+                },
+                {
+                    regex: /\bborn\s+on\s+(Nam Định|Hanoi|Vietnam|[A-Z][a-z]+)\b/g,
+                    type: "Sai giới từ nơi chốn",
+                    fixFn: (m) => m.replace(/on/i, "in"),
+                    explain: "Nơi sinh (tỉnh/thành phố/quốc gia) dùng giới từ 'in': 'born in Nam Định'."
+                },
+                {
+                    regex: /\bbirthday\s+is\s+in\s+(the\s+)?(eighth|first|second|third|\d+)/gi,
+                    type: "Sai giới từ chỉ ngày cụ thể",
+                    fixFn: (m) => m.replace(/in/i, "on"),
+                    explain: "Ngày cụ thể bắt buộc dùng giới từ 'on' (on July 8th)."
+                },
+                {
+                    regex: /\b(informations|advices|homeworks|houseworks|equipments|luggages)\b/gi,
+                    type: "Thêm 's' vào danh từ không đếm được",
+                    fixFn: (m) => m.slice(0, -1),
+                    explain: "'Information, advice, homework, housework' là danh từ KHÔNG đếm được, không bao giờ thêm 's'."
+                },
+                {
+                    regex: /\b(a|an)\s+(friend|student|teacher|hotel|city|smartphone|machine|person|uniform|story|problem|dream|promise|idea|meeting|holiday|trip|house|dormitory)\b/gi,
+                    type: null // Valid singular noun with article - skip
+                },
+                {
+                    regex: /\b(is|was|have|has|bought|visited|stayed in|wears|wearing|found)\s+(good student|close friend|best friend|hotel|smartphone|uniform|cardigan|story|city|dormitory|house)\b/gi,
+                    type: "Thiếu mạo từ (a / an / the / my) trước danh từ số ít",
+                    fixFn: (m) => {
+                        const parts = m.split(/\s+/);
+                        const last = parts[parts.length - 1];
+                        const prefix = parts.slice(0, -1).join(" ");
+                        return `${prefix} a ${last}`;
+                    },
+                    explain: "Danh từ đếm được số ít (friend, hotel, uniform, story...) bắt buộc phải có mạo từ 'a/an/the' hoặc tính từ sở hữu 'my/his/her' đứng trước."
+                },
+                {
+                    regex: /\btoo\s+many\s+(traffic|pollution|noise|money|homework|time|water)\b/gi,
+                    type: "Dùng sai 'too many' với danh từ không đếm được (Unit 5)",
+                    fixFn: (m) => m.replace(/too\s+many/i, "too much"),
+                    explain: "Danh từ không đếm được (traffic, pollution, money, time...) phải dùng 'too much'."
+                },
+                {
+                    regex: /\btoo\s+much\s+(cars|people|bikes|motorbikes|students|things|choices)\b/gi,
+                    type: "Dùng sai 'too much' với danh từ đếm được số nhiều (Unit 5)",
+                    fixFn: (m) => m.replace(/too\s+much/i, "too many"),
+                    explain: "Danh từ đếm được số nhiều (cars, people, choices...) phải dùng 'too many'."
+                },
+                {
+                    regex: /\btold\s+that\b/gi,
+                    type: "Thiếu tân ngữ chỉ người sau 'told' (Unit 12)",
+                    fixFn: () => "said that / told me that",
+                    explain: "'Tell / Told' phải có người nghe phía sau (told me / told him), không có người nghe thì dùng 'said that'."
+                }
+            ];
+
+            // 2.5 Bộ kiểm tra CHÍNH TẢ & LỖI ĐÁNH MÁY (Spelling & Typo Checker)
+            const spellingDictionary = {
+                "frend": "friend", "freind": "friend", "frends": "friends",
+                "becouse": "because", "becuase": "because", "becasue": "because", "beacuse": "because",
+                "althought": "although", "althoug": "although",
+                "enviroment": "environment", "enviornment": "environment",
+                "univercity": "university", "unversity": "university", "univeristy": "university",
+                "dormitary": "dormitory", "domitory": "dormitory",
+                "studing": "studying", "studdy": "study", "stydy": "study",
+                "wich": "which", "whith": "with", "wiht": "with",
+                "thier": "their", "recieve": "receive", "beleive": "believe",
+                "definitly": "definitely", "definately": "definitely",
+                "seperate": "separate", "occured": "occurred",
+                "tommorow": "tomorrow", "tomorow": "tomorrow",
+                "yestarday": "yesterday", "yeserday": "yesterday",
+                "beatiful": "beautiful", "beautifull": "beautiful",
+                "intresting": "interesting", "intersting": "interesting",
+                "importent": "important", "improtant": "important",
+                "diferent": "different", "diffrent": "different",
+                "favrite": "favorite", "favourit": "favorite",
+                "resturant": "restaurant", "restarant": "restaurant",
+                "suvenir": "souvenir", "souvenier": "souvenir",
+                "sightsing": "sightseeing", "sightseing": "sightseeing",
+                "expencive": "expensive", "expensiv": "expensive",
+                "comfortable": "comfortable", "confortable": "comfortable",
+                "generus": "generous", "genrous": "generous",
+                "talktive": "talkative", "freindly": "friendly", "frendly": "friendly",
+                "hardworking": "hard-working", "overwight": "overweight",
+                "invented": "invented", "invinted": "invented",
+                "tecnology": "technology", "technolgy": "technology",
+                "langauge": "language", "languge": "language",
+                "grammer": "grammar", "vocabuary": "vocabulary", "vocablary": "vocabulary",
+                "exersice": "exercise", "exercize": "exercise",
+                "happend": "happened", "hapened": "happened",
+                "realise": "realize", "relize": "realize",
+                "unbelivable": "unbelievable", "unbeleivable": "unbelievable",
+                "personalty": "personality", "personallity": "personality",
+                "apperance": "appearance", "appearence": "appearance",
+                "clothe": "clothes", "cloths": "clothes",
+                "shcool": "school", "schoool": "school",
+                "pepole": "people", "poeple": "people",
+                "alway": "always", "alwys": "always",
+                "realy": "really", "relly": "really",
+                "verry": "very", "vrey": "very",
+                "togeather": "together", "togather": "together",
+                "famly": "family", "famlily": "family",
+                "holliday": "holiday", "holydays": "holidays",
+                "memmorable": "memorable", "memorabel": "memorable",
+                "unforgetable": "unforgettable",
+                "transportaion": "transportation", "poluted": "polluted", "crowed": "crowded",
+                "exiting": "exciting", "excting": "exciting",
+                "advise": "advice (danh từ)", "praticse": "practice", "practise": "practice",
+                "marrid": "married", "divorsed": "divorced",
+                "primery": "primary", "secondery": "secondary",
+                "litterature": "literature", "scince": "science",
+                "decison": "decision", "desicion": "decision",
+                "gossips": "gossip (không đếm được)", "sudendly": "suddenly", "eventualy": "eventually"
+            };
+
+            const tokenMatches = rawText.match(/\b[a-zA-Z]+\b/g) || [];
+            tokenMatches.forEach(tok => {
+                const lower = tok.toLowerCase();
+                if (spellingDictionary[lower]) {
+                    const suggestion = spellingDictionary[lower];
+                    if (!errors.some(e => e.wrong === tok && e.type.includes("Chính tả"))) {
+                        errors.push({
+                            type: "Lỗi Chính tả / Đánh máy (Spelling)",
+                            wrong: tok,
+                            fix: suggestion,
+                            explain: `Từ "${tok}" bị viết sai chính tả. Cách viết đúng trong tiếng Anh là "${suggestion}".`
+                        });
+                        vocabScore -= 0.35;
+                    }
+                } else if (/(.)\1\1/.test(lower)) {
+                    // Bắt lỗi lặp 3 chữ cái giống nhau liên tiếp (vd: goood, frieeend)
+                    if (!errors.some(e => e.wrong === tok && e.type.includes("Chính tả"))) {
+                        errors.push({
+                            type: "Lỗi Chính tả (Thừa ký tự lặp)",
+                            wrong: tok,
+                            fix: tok.replace(/(.)\1{2,}/g, "$1$1"),
+                            explain: `Từ "${tok}" có 3 ký tự giống nhau đứng liền nhau, hãy kiểm tra lại chính tả.`
+                        });
+                        vocabScore -= 0.35;
+                    }
+                }
+            });
+
+            // Bắt lỗi dính dấu câu (vd: "word,word" không có dấu cách sau dấu phẩy/chấm)
+            const missingSpaceMatches = rawText.match(/[a-zA-Z][,.;:!?][a-zA-Z]/g) || [];
+            missingSpaceMatches.forEach(m => {
+                if (!errors.some(e => e.wrong === m)) {
+                    errors.push({
+                        type: "Lỗi trình bày / Chính tả dấu câu",
+                        wrong: m,
+                        fix: m.replace(/([,.;:!?])/, "$1 "),
+                        explain: "Sau dấu phẩy (,) hoặc dấu chấm (.) bắt buộc phải có một khoảng trắng trước khi viết từ tiếp theo."
+                    });
+                    grammarScore -= 0.2;
+                }
+            });
+
+            grammarRules.forEach(rule => {
+                if (!rule.type || typeof rule.fixFn !== 'function') return;
+                let match;
+                while ((match = rule.regex.exec(rawText)) !== null) {
+                    const matchedStr = match[0];
+                    const fixedStr = rule.fixFn(matchedStr);
+                    if (!errors.some(e => e.wrong === matchedStr && e.type === rule.type)) {
+                        errors.push({
+                            type: rule.type,
+                            wrong: matchedStr,
+                            fix: fixedStr,
+                            explain: rule.explain
+                        });
+                        grammarScore -= 0.35;
+                    }
+                }
+            });
+
+            // 3. Kiểm tra thì đặc thù & Nội dung theo từng Unit (Form II: Content Checklist)
+            let unitChecklistItems = [];
+            let missingCount = 0;
+
+            if (mode.startsWith('unit_')) {
+                const uId = parseInt(mode.split('_')[1], 10);
+                const checkers = unitContentCheckers[uId] || [];
+
+                checkers.forEach(item => {
+                    const passed = item.regex.test(rawText);
+                    unitChecklistItems.push({ label: item.label, passed });
+                    if (!passed) {
+                        missingCount++;
+                        taskScore -= 0.65;
+                    } else {
+                        goodPoints.push(`Đạt ${item.label}`);
+                    }
+                });
+
+                // Kiểm tra giải thích (Explanation) và ví dụ (Examples) theo Form II
+                const hasExplanation = /\b(because|since|so|therefore|that's why|this helps|the reason)\b/i.test(rawText);
+                const hasExample = /\b(for example|for instance|such as|like|in a photo|one day|when we)\b/i.test(rawText);
+
+                unitChecklistItems.push({
+                    label: "Explanation (Có giải thích lý do / cảm xúc)",
+                    passed: hasExplanation
+                });
+                if (!hasExplanation) {
+                    taskScore -= 0.4;
+                    errors.push({
+                        type: "Thiếu phát triển ý (Chỉ liệt kê, chưa giải thích)",
+                        wrong: "Không thấy từ nối giải thích (because, so, that's why...)",
+                        fix: "Thêm 'because + lý do' hoặc 'so + kết quả' cho mỗi ý chính.",
+                        explain: "Theo Form II, chỉ liệt kê thông tin mà không giải thích lý do chưa được tính là phát triển ý tốt."
+                    });
+                }
+
+                unitChecklistItems.push({
+                    label: "Examples (Có ví dụ minh họa / chi tiết cụ thể)",
+                    passed: hasExample
+                });
+                if (!hasExample) {
+                    taskScore -= 0.25;
+                }
+
+                // Kiểm tra thì bắt buộc của từng Unit
+                if ([2, 7, 9, 11, 12].includes(uId)) {
+                    const hasPast = /\b(was|were|went|had|did|saw|stayed|rented|bought|walked|started|born|worked|played|used to|read|heard|realized|drove)\b/i.test(rawText);
+                    if (!hasPast) {
+                        errors.push({
+                            type: `Sai thì trọng tâm của Unit ${uId} (Thiếu Quá khứ đơn)`,
+                            wrong: "Bài kể chuyện quá khứ nhưng chưa thấy động từ Quá khứ đơn",
+                            fix: "Chuyển động từ sang thì Quá khứ đơn (was/were, went, had, stayed, used to...).",
+                            explain: `Unit ${uId} yêu cầu kể lại sự việc trong quá khứ.`
+                        });
+                        grammarScore -= 0.7;
+                    } else {
+                        goodPoints.push(`Đã sử dụng thì Quá khứ đúng ngữ cảnh Unit ${uId}`);
+                    }
+                }
+                if (uId === 4 && !/\b(have|has)\s+(already|just|[a-z]+ed|done|made|been|gone|tidied|bought)\b/i.test(rawText)) {
+                    errors.push({
+                        type: "Thiếu thì Hiện tại hoàn thành trọng tâm Unit 4",
+                        wrong: "Chưa thấy cấu trúc 'have/has + already/just + V3/ed'",
+                        fix: "Thêm câu dùng Present Perfect (Ví dụ: 'I have already tidied my room.').",
+                        explain: "Unit 4 yêu cầu nói về các việc đã hoàn thành hôm nay bằng Hiện tại hoàn thành."
+                    });
+                    grammarScore -= 0.6;
+                }
+                if (uId === 5 && !/\b(more\s+[a-z]+\s+than|[a-z]+er\s+than|the\s+best|the\s+most|too\s+many|too\s+much)\b/i.test(rawText)) {
+                    errors.push({
+                        type: "Thiếu cấu trúc So sánh / Lượng từ trọng tâm Unit 5",
+                        wrong: "Chưa thấy so sánh hơn/nhất hoặc 'too many / too much'",
+                        fix: "Thêm câu so sánh với quê hương (Ví dụ: 'It is more exciting than my hometown.').",
+                        explain: "Unit 5 yêu cầu sử dụng Comparatives, Superlatives và 'too many/too much'."
+                    });
+                    grammarScore -= 0.6;
+                }
+                if (uId === 10 && !/\b(was|were)\s+(invented|designed|created|discovered|made)\b/i.test(rawText)) {
+                    errors.push({
+                        type: "Thiếu Thể bị động Quá khứ đơn trọng tâm Unit 10",
+                        wrong: "Chưa thấy cấu trúc 'was/were + invented/designed'",
+                        fix: "Thêm câu: 'It was invented by [Inventor] in [Year].'",
+                        explain: "Unit 10 yêu cầu dùng Passive Voice quá khứ để nói về lịch sử phát minh."
+                    });
+                    grammarScore -= 0.6;
+                }
+                if (uId === 12 && !/\bhad\s+[a-z]+(ed|en|t|n|left|driven|gone|seen|forgotten)\b/i.test(rawText)) {
+                    errors.push({
+                        type: "Thiếu thì Quá khứ hoàn thành (had + V3) trọng tâm Unit 12",
+                        wrong: "Chưa thấy cấu trúc 'had + V3/ed'",
+                        fix: "Thêm câu diễn tả việc xảy ra trước đó: 'After he had driven 100 km...'",
+                        explain: "Unit 12 yêu cầu dùng Past Perfect (had + V3) để kể sự việc xảy ra trước mốc quá khứ."
+                    });
+                    grammarScore -= 0.6;
+                }
+            }
+
+            // 4. Kiểm tra độ dài & từ nối (Coherence)
+            const targetMinWords = mode.startsWith('unit_') ? 75 : (mode === 'part1' ? 45 : 28);
+            if (wordCount < targetMinWords) {
+                const deficit = targetMinWords - wordCount;
+                errors.push({
+                    type: "Bài viết quá ngắn so với chuẩn thi",
+                    wrong: `Hiện tại mới có ${wordCount} từ (yêu cầu tối thiểu ${targetMinWords} từ)`,
+                    fix: `Cần viết bổ sung thêm khoảng ${deficit} từ nữa (thêm lý do 'because' và ví dụ 'for example').`,
+                    explain: "Trong phòng thi, nói/viết quá ngắn sẽ không đủ thời gian 1-2 phút và bị trừ điểm phát triển ý."
+                });
+                coherenceScore -= Math.min(1.2, (deficit / targetMinWords) * 1.3);
+                taskScore -= 0.5;
+            } else {
+                goodPoints.push(`Đạt độ dài chuẩn (${wordCount} từ)`);
+            }
+
+            const linkingWords = rawText.match(/\b(because|so|although|even though|however|besides|in addition|for example|for instance|first|finally|moreover|therefore|actually|honestly)\b/gi) || [];
+            if (linkingWords.length < 2 && wordCount >= 25) {
+                errors.push({
+                    type: "Thiếu từ nối mạch lạc (Cohesive Devices)",
+                    wrong: `Chỉ dùng ${linkingWords.length} từ nối trong cả bài`,
+                    fix: "Sử dụng thêm các từ nối: 'Because, Although, However, For example, Besides...'",
+                    explain: "Từ nối giúp câu văn liên kết tự nhiên và nâng điểm tiêu chí Fluency & Coherence."
+                });
+                coherenceScore -= 0.4;
+            } else if (linkingWords.length >= 2) {
+                goodPoints.push(`Dùng tốt ${linkingWords.length} từ nối mạch lạc`);
+            }
+
+            // Chuẩn hóa điểm từng cột
+            taskScore = Math.max(0, Math.min(3.0, taskScore));
+            grammarScore = Math.max(0, Math.min(3.5, grammarScore));
+            vocabScore = Math.max(0, Math.min(2.0, vocabScore));
+            coherenceScore = Math.max(0, Math.min(1.5, coherenceScore));
+
+            let total10 = +(taskScore + grammarScore + vocabScore + coherenceScore).toFixed(1);
+            if (wordCount < 15) total10 = Math.min(total10, 2.5);
+
+            // Quy đổi sang Form I: 4 tiêu chí IELTS Speaking (/9.0, làm tròn 0.5)
+            const roundIelts = (val) => Math.max(1.0, Math.min(9.0, Math.round(val * 2) / 2));
+            const fc9 = roundIelts((coherenceScore / 1.5) * 6.5 + (wordCount >= targetMinWords ? 1.5 : 0.5));
+            const lr9 = roundIelts((vocabScore / 2.0) * 7.5 + (lexicalDiversity > 0.55 ? 0.5 : 0));
+            const gr9 = roundIelts((grammarScore / 3.5) * 8.0);
+            const pr9 = roundIelts(errors.some(e => e.type.includes("Chính tả")) ? 5.5 : (wordCount >= 40 ? 6.5 : 5.5));
+            const overall9 = roundIelts((fc9 + lr9 + gr9 + pr9) / 4);
+
+            // Xây dựng HTML Checklist (Form II)
+            if (unitChecklistItems.length > 0) {
+                checklistHtml = `
+                    <div class="bg-[#F8FAFF] border-2 border-[#140F2D] rounded-xl p-3">
+                        <div class="font-display font-bold text-xs uppercase text-[#140F2D] mb-2">
+                            📋 FORM II: CONTENT CHECKLIST (KIỂM TRA ĐỦ Ý ĐỀ BÀI)
+                        </div>
+                        <div class="space-y-1.5 text-xs">
+                            ${unitChecklistItems.map(c => `
+                                <div class="flex items-center justify-between p-1.5 rounded-lg ${c.passed ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : 'bg-red-50 text-red-700 border border-red-200 font-bold'}">
+                                    <span>${c.passed ? '☑️ ĐẠT' : '❌ THIẾU'}: ${c.label}</span>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Xây dựng HTML Danh sách lỗi chi tiết
+            let errorsHtml = "";
+            if (errors.length > 0) {
+                errorsHtml = `
+                    <div class="space-y-2">
+                        <div class="font-display font-bold text-xs uppercase text-[#E11D48]">
+                            🚨 PHÁT HIỆN ${errors.length} LỖI CẦN SỬA NGAY:
+                        </div>
+                        ${errors.map((err, i) => `
+                            <div class="bg-[#FFF1F2] border-2 border-[#140F2D] rounded-xl p-2.5 text-xs space-y-1">
+                                <div class="font-bold text-[#E11D48]">#${i + 1}. ${err.type}</div>
+                                <div class="text-red-700">❌ <strong>Chỗ sai:</strong> <span class="line-through">${err.wrong}</span></div>
+                                <div class="text-emerald-700 font-bold">✅ <strong>Sửa thành:</strong> ${err.fix}</div>
+                                <div class="text-slate-700 bg-white p-1.5 rounded border border-pink-200">💡 <em>Giải thích:</em> ${err.explain}</div>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+            } else {
+                errorsHtml = `
+                    <div class="bg-emerald-50 border-2 border-emerald-600 rounded-xl p-3 text-xs text-emerald-900 font-semibold">
+                        🎉 Xuất sắc! Không phát hiện lỗi ngữ pháp hay chính tả cơ bản nào trong bài viết của bạn.
+                    </div>
+                `;
+            }
+
+            // Render toàn bộ kết quả
+            const badgeColor = total10 >= 7.0 ? 'bg-[#CCFF00] text-[#140F2D]' : (total10 >= 5.0 ? 'bg-[#00F0FF] text-[#140F2D]' : 'bg-[#FF2A85] text-white');
+            feedbackEl.innerHTML = `
+                <div class="border-2 border-[#140F2D] rounded-2xl p-3.5 bg-white shadow-[4px_4px_0_#140F2D] space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b-2 border-dashed border-slate-300">
+                        <div>
+                            <div class="text-[11px] font-mono uppercase text-slate-500">KẾT QUẢ CHẤM GẮT A2</div>
+                            <div class="font-display font-bold text-lg text-[#140F2D]">Điểm Quy Đổi: ${total10} / 10.0</div>
+                        </div>
+                        <span class="${badgeColor} border-2 border-[#140F2D] px-3 py-1 rounded-full font-display font-bold text-xs">
+                            ${total10 >= 7.0 ? 'PASS MỤC TIÊU 7.0+ ★' : (total10 >= 5.0 ? 'CẦN SỬA LỖI ĐỂ LÊN 7+' : 'CHƯA ĐẠT YÊU CẦU')}
+                        </span>
+                    </div>
+
+                    <!-- 4 Cột Điểm Thang 10 -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center text-xs">
+                        <div class="bg-[#F4F6FF] border border-[#140F2D] p-2 rounded-xl">
+                            <div class="text-slate-500 text-[10px]">Đủ ý đề bài</div>
+                            <div class="font-bold text-sm text-[#140F2D]">${taskScore.toFixed(1)}/3.0</div>
+                        </div>
+                        <div class="bg-[#F4F6FF] border border-[#140F2D] p-2 rounded-xl">
+                            <div class="text-slate-500 text-[10px]">Ngữ pháp & Thì</div>
+                            <div class="font-bold text-sm text-[#140F2D]">${grammarScore.toFixed(1)}/3.5</div>
+                        </div>
+                        <div class="bg-[#F4F6FF] border border-[#140F2D] p-2 rounded-xl">
+                            <div class="text-slate-500 text-[10px]">Từ vựng & Chính tả</div>
+                            <div class="font-bold text-sm text-[#140F2D]">${vocabScore.toFixed(1)}/2.0</div>
+                        </div>
+                        <div class="bg-[#F4F6FF] border border-[#140F2D] p-2 rounded-xl">
+                            <div class="text-slate-500 text-[10px]">Độ dài & Mạch lạc</div>
+                            <div class="font-bold text-sm text-[#140F2D]">${coherenceScore.toFixed(1)}/1.5</div>
+                        </div>
+                    </div>
+
+                    <!-- FORM I: IELTS SPEAKING 4 TIÊU CHÍ (/9.0) -->
+                    <div class="bg-[#FAF5FF] border-2 border-[#140F2D] rounded-xl p-3">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="font-display font-bold text-xs text-[#6B21A8]">📊 FORM I: IELTS SPEAKING STRICT ASSESSMENT</span>
+                            <span class="bg-[#140F2D] text-[#CCFF00] font-mono text-xs font-bold px-2 py-0.5 rounded">OVERALL: ${overall9.toFixed(1)} / 9</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-1.5 text-xs">
+                            <div class="bg-white p-1.5 rounded border border-purple-200 flex justify-between">
+                                <span>Fluency & Coherence:</span><strong>${fc9.toFixed(1)}/9</strong>
+                            </div>
+                            <div class="bg-white p-1.5 rounded border border-purple-200 flex justify-between">
+                                <span>Lexical Resource:</span><strong>${lr9.toFixed(1)}/9</strong>
+                            </div>
+                            <div class="bg-white p-1.5 rounded border border-purple-200 flex justify-between">
+                                <span>Grammar Accuracy:</span><strong>${gr9.toFixed(1)}/9</strong>
+                            </div>
+                            <div class="bg-white p-1.5 rounded border border-purple-200 flex justify-between">
+                                <span>Pronunciation Ready:</span><strong>${pr9.toFixed(1)}/9</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    ${checklistHtml}
+                    ${errorsHtml}
+
+                    <!-- FORM III: 6 NHÓM NỘI DUNG PART 2 -->
+                    <details class="bg-[#F0FDFA] border border-[#140F2D] rounded-xl p-2.5 text-xs">
+                        <summary class="font-display font-bold cursor-pointer text-[#0F766E]">
+                            📑 FORM III: Bảng Tự Kiểm Tra 6 Nhóm Nội Dung Part 2 (Bấm để xem)
+                        </summary>
+                        <ul class="mt-2 space-y-1 text-slate-700 list-disc pl-4">
+                            <li><strong>Identification:</strong> Đã giới thiệu đúng đối tượng/sự vật/sự kiện chưa?</li>
+                            <li><strong>Background:</strong> Đã nói rõ bối cảnh, thời gian, địa điểm hoặc hoàn cảnh chưa?</li>
+                            <li><strong>Description:</strong> Đã mô tả đặc điểm cụ thể chưa?</li>
+                            <li><strong>Experience / Details:</strong> Đã kể trải nghiệm, hoạt động hoặc chi tiết liên quan chưa?</li>
+                            <li><strong>Explanation:</strong> Đã giải thích lý do, ý nghĩa hoặc cảm xúc chưa?</li>
+                            <li><strong>Example:</strong> Đã đưa ví dụ minh họa chưa?</li>
+                        </ul>
+                    </details>
+                </div>
+            `;
+            feedbackEl.classList.remove('hidden');
+
+            lastFeedbackReportText = `KẾT QUẢ CHẤM A2 (${total10}/10 - IELTS Overall: ${overall9}/9)\nSố từ: ${wordCount}\nSố lỗi phát hiện: ${errors.length}\n` +
+                errors.map((e, i) => `${i + 1}. ${e.type}: "${e.wrong}" -> "${e.fix}"`).join('\n');
+            lastGradedScore10 = total10;
+            lastGradedIelts = overall9;
+        }
+
+        // ==================== SAVED ESSAYS NOTEBOOK (LOCALSTORAGE) ====================
+        function getSavedEssays() {
+            try {
+                return JSON.parse(localStorage.getItem(SAVED_ESSAYS_KEY) || "[]");
+            } catch (e) {
+                return [];
+            }
+        }
+
+        function saveEssayEntry(source) {
+            let content = "";
+            let label = "";
+            let unitTag = 0;
+
+            if (source === 'part1') {
+                content = document.getElementById('part1-textarea').value.trim();
+                label = "Part 1: Self-Introduction";
+                unitTag = 0;
+            } else {
+                content = document.getElementById('unit-writing-input').value.trim();
+                const target = document.getElementById('writing-target-select').value;
+                const targetName = target === 'part2' ? 'Part 2 Cue Card' : (target === 'part3_q1' ? 'Part 3 - Q1' : 'Part 3 - Q2');
+                label = `Unit ${currentUnitId} (${targetName})`;
+                unitTag = currentUnitId;
+            }
+
+            if (!content) {
+                showToast("Khung viết đang trống! Hãy viết bài trước khi lưu nhé.");
+                return;
+            }
+
+            const words = content.split(/\s+/).filter(Boolean).length;
+            const now = new Date();
+            const timeStr = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')} - ${String(now.getDate()).padStart(2, '0')}/${String(now.getMonth() + 1).padStart(2, '0')}/${now.getFullYear()}`;
+
+            const list = getSavedEssays();
+            list.unshift({
+                id: Date.now(),
+                unitId: unitTag,
+                label: label,
+                content: content,
+                wordCount: words,
+                score10: lastGradedScore10,
+                ielts: lastGradedIelts,
+                savedAt: timeStr
+            });
+
+            localStorage.setItem(SAVED_ESSAYS_KEY, JSON.stringify(list));
+            renderSavedEssays();
+            showToast(`💾 Đã lưu "${label}" vào Sổ Tay Bài Viết!`);
+        }
+
+        function renderSavedEssays() {
+            const container = document.getElementById('saved-essays-list');
+            const badge = document.getElementById('saved-count-badge');
+            const filterEl = document.getElementById('saved-filter-select');
+            if (!container) return;
+
+            const all = getSavedEssays();
+            if (badge) badge.textContent = all.length;
+
+            const filterMode = filterEl ? filterEl.value : 'all';
+            const filtered = filterMode === 'current'
+                ? all.filter(item => item.unitId === currentUnitId)
+                : all;
+
+            if (filtered.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center text-xs text-slate-500 bg-[#F8FAFF] border border-dashed border-slate-300 rounded-xl p-4">
+                        Chưa có bài viết nào được lưu ở mục này.<br>Viết xong bạn bấm nút <strong>"💾 Lưu bài viết này vào sổ tay"</strong> để lưu lại đọc ôn nhé!
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = filtered.map(item => `
+                <div class="bg-[#FFFBEB] border-2 border-[#140F2D] rounded-xl p-3 text-xs space-y-1.5 shadow-[2px_2px_0_#140F2D]">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="font-display font-bold text-[#FF2A85]">${item.label}</span>
+                        <span class="font-mono text-[10px] text-slate-500">${item.savedAt}</span>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+                        <span class="bg-white border border-[#140F2D] px-2 py-0.5 rounded font-mono">${item.wordCount} từ</span>
+                        ${item.score10 !== null ? `<span class="bg-[#CCFF00] border border-[#140F2D] px-2 py-0.5 rounded font-bold">Điểm: ${item.score10}/10 (IELTS ${item.ielts})</span>` : ''}
+                    </div>
+                    <p class="text-slate-800 bg-white p-2 rounded-lg border border-slate-300 leading-relaxed whitespace-pre-line">${item.content}</p>
+                    <div class="flex flex-wrap items-center gap-1.5 pt-1">
+                        <button onclick="loadSavedEssayToEditor(${item.id})" class="bg-[#00F0FF] border border-[#140F2D] px-2.5 py-1 rounded-lg font-bold hover:opacity-90">
+                            ✍️ Nạp lên khung để sửa tiếp
+                        </button>
+                        <button onclick="speakSavedEssay(${item.id})" class="bg-white border border-[#140F2D] px-2.5 py-1 rounded-lg font-bold hover:bg-slate-100">
+                            🔊 Nghe đọc lại
+                        </button>
+                        <button onclick="deleteSavedEssay(${item.id})" class="ml-auto bg-red-100 text-red-700 border border-red-400 px-2 py-1 rounded-lg font-bold hover:bg-red-200">
+                            🗑️ Xóa
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function loadSavedEssayToEditor(id) {
+            const item = getSavedEssays().find(x => x.id === id);
+            if (!item) return;
+
+            if (item.unitId === 0) {
+                switchMainMode('part1');
+                document.getElementById('part1-textarea').value = item.content;
+            } else {
+                switchMainMode('units');
+                loadUnit(item.unitId);
+                document.getElementById('unit-writing-input').value = item.content;
+                updateWordCount();
+            }
+            showToast(`📖 Đã mở lại bài "${item.label}" để bạn đọc và chỉnh sửa!`);
+        }
+
+        function speakSavedEssay(id) {
+            const item = getSavedEssays().find(x => x.id === id);
+            if (item) speakText(item.content);
+        }
+
+        function deleteSavedEssay(id) {
+            const updated = getSavedEssays().filter(x => x.id !== id);
+            localStorage.setItem(SAVED_ESSAYS_KEY, JSON.stringify(updated));
+            renderSavedEssays();
+            showToast("🗑️ Đã xóa bài khỏi sổ tay.");
+        }
+
+        // ==================== SPEECH & CLIPBOARD HELPERS ====================
+        function speakText(text) {
+            if (!text || !text.trim()) {
+                showToast("Không có nội dung tiếng Anh để đọc!");
+                return;
+            }
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'en-US';
+                utterance.rate = 0.92;
+                window.speechSynthesis.speak(utterance);
+                showToast("🔊 Đang đọc phát âm tiếng Anh...");
+            } else {
+                showToast("Trình duyệt của bạn không hỗ trợ đọc giọng nói.");
+            }
+        }
+
+        function speakCurrentSample() {
+            const unit = unitsData.find(u => u.id === currentUnitId);
+            if (unit) speakText(unit.sampleP2);
+        }
+
+        function copyFeedbackReport() {
+            if (!lastFeedbackReportText) {
+                showToast("Bạn hãy bấm 'Chấm điểm & Sửa lỗi' trước khi copy nhé!");
+                return;
+            }
+            const temp = document.createElement('textarea');
+            temp.value = lastFeedbackReportText;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+            showToast("📋 Đã copy bảng chấm điểm & danh sách lỗi vào bộ nhớ tạm!");
+        }
+    </script>
+</body>
+</html>
